@@ -39,4 +39,4 @@ SpellActivationOverlayDB = {
 
 The `[number] = boolean` syntax can be read as "the texture with [FileDataID](https://warcraft.wiki.gg/wiki/FileDataID) of `number` is embedded / not embedded in native game files".
 
-Based on this test, it seems that Cataclysm includes all textures up until at least FileDataID `511469`. As such, textures up until this number are excluded when packaging the Cataclysm [flavor](./flavor.md), significantly reducing archive size.
+Based on this test, it seems that Cataclysm includes all textures up until at least FileDataID `511469`. As such, textures up until this number are excluded when packaging the Cataclysm [flavor](./Flavor), significantly reducing archive size.

@@ -27,13 +27,13 @@ Wrath packaging has no specific setup.
 
 ### Cataclysm
 
-Cataclysm packaging removes some spell alert [textures](./texture.md) because they are already embedded in native game files.
+Cataclysm packaging removes some spell alert [textures](./Texture) because they are already embedded in native game files.
 
 The packaging also removes the generic spell alert sound, already embedded in native game files.
 
 ## Re-inventing effects
 
-The SpellActivationOverlay functionality was introduced in [Cataclysm](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Cataclysm). Because of that, effects prior to Cataclysm had to be invented. This is especially true for [overlays](./overlay.md).
+The SpellActivationOverlay functionality was introduced in [Cataclysm](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Cataclysm). Because of that, effects prior to Cataclysm had to be invented. This is especially true for [overlays](./Overlay).
 
 Ideally, an effect has not changed at all throughout its entire lifespan, in which case its texture and position can be re-used. This is by far the easiest situation to work with.
 

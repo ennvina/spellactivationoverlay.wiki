@@ -8,11 +8,11 @@ Each class defines its own list of overlays. The code is designed to load only i
 - setting up trackers that will detect when an overlay triggers
 - adding overlay options to the options panel
 
-Lists below summarize all available overlays. Unless otherwise stated, an overlay is available to all [flavors](./flavor.md).
+Lists below summarize all available overlays. Unless otherwise stated, an overlay is available to all [flavors](./Flavor).
 
 ### Death Knight
 
-> _Main article: [Death Knight](./death_knight.md)_
+> _Main article: [Death Knight](./Death Knight)_
 
 The following overlays are supported for Death Knight:
 - Rime
@@ -23,7 +23,7 @@ The following overlays are supported for Death Knight:
 
 ### Druid
 
-> _Main article: [Druid](./druid.md)_
+> _Main article: [Druid](./Druid)_
 
 The following overlays are supported for Druid:
 - Omen of Clarity
@@ -37,7 +37,7 @@ The following overlays are supported for Druid:
 
 ### Hunter
 
-> _Main article: [Hunter](./hunter.md)_
+> _Main article: [Hunter](./Hunter)_
 
 The following overlays are supported for Hunter:
 - Improved Steady Shot (Wrath, Cataclysm)
@@ -47,7 +47,7 @@ The following overlays are supported for Hunter:
 
 ### Mage
 
-> _Main article: [Mage](./mage.md)_
+> _Main article: [Mage](./Mage)_
 
 The following overlays are supported for Mage:
 - Arcane Concentration
@@ -65,7 +65,7 @@ The following overlays are supported for Mage:
 
 ### Paladin
 
-> _Main article: [Paladin](./paladin.md)_
+> _Main article: [Paladin](./Paladin)_
 
 The following overlays are supported for Paladin:
 - Infusion of Light (Wrath, Cataclysm)
@@ -74,7 +74,7 @@ The following overlays are supported for Paladin:
 
 ### Priest
 
-> _Main article: [Priest](./priest.md)_
+> _Main article: [Priest](./Priest)_
 
 The following overlays are supported for Priest:
 - Surge of Light (Burning Crusade, Wrath, Cataclysm)
@@ -84,14 +84,14 @@ The following overlays are supported for Priest:
 
 ### Rogue
 
-> _Main article: [Rogue](./rogue.md)_
+> _Main article: [Rogue](./Rogue)_
 
 The following overlay is supported for Rogue:
 - Riposte
 
 ### Shaman
 
-> _Main article: [Shaman](./shaman.md)_
+> _Main article: [Shaman](./Shaman)_
 
 The following overlays are supported for Shaman:
 - Elemental Focus
@@ -104,7 +104,7 @@ The following overlays are supported for Shaman:
 
 ### Warlock
 
-> _Main article: [Warlock](./warlock.md)_
+> _Main article: [Warlock](./Warlock)_
 
 The following overlays are supported for Warlock:
 - Nightfall, a.k.a. Shadow Trance
@@ -115,7 +115,7 @@ The following overlays are supported for Warlock:
 
 ### Warrior
 
-> _Main article: [Warrior](./warrior.md)_
+> _Main article: [Warrior](./Warrior)_
 
 The following overlays are supported for Warrior:
 - Sudden Death (Wrath)
@@ -190,7 +190,7 @@ When a component needs to call `SpellActivationOverlay_ShowAllOverlays`, it usua
 
 ### Mid-level
 
-At a higher level, the addon may use an [**aura**](./aura.md), which defines a set of triggers and and the visual appearance of the overlay.
+At a higher level, the addon may use an [**aura**](./Aura), which defines a set of triggers and and the visual appearance of the overlay.
 
 Auras are _registered_ using the `SAO.RegisterAura` function:
 ```lua
@@ -201,7 +201,7 @@ function SAO.RegisterAura(self, name, stacks, spellID, texture, positions, scale
 - **stacks** is the number of stacks to trigger the aura, or 0 to trigger at any stacks
 - **texture** is not quite the same as texture path passed to the `ShowAllOverlays` function
 - **positions**, **scale**, **r**, **g**, **b**, **autoPulse** and **combatOnly** are passed as is to `ShowAllOverlays`
-- **glowIDs** is the optional list of glowing button IDs for the [glowing button](./glow.md) functionality
+- **glowIDs** is the optional list of glowing button IDs for the [glowing button](./Glowing Button) functionality
 
 The `texture` parameter is either:
 - the empty string, which means "do not display an overlay"
@@ -210,7 +210,7 @@ The `texture` parameter is either:
 
 ### High-level
 
-At the highest level, the addon may use an [**effect**](./effect.md). Here are the _base effect_ elements that are of interest for overlays:
+At the highest level, the addon may use an [**effect**](./Effect). Here are the _base effect_ elements that are of interest for overlays:
 ```lua
 {
     spellID = 12345,
@@ -243,4 +243,4 @@ SAO:CreateEffect(
     }
 );
 ```
-In the above example, the overlay is simply defined by its spell ID `59052` and its overlay definition `overlay = { texture = "rime", location = "Top" }`, the rest is implied e.g., scale is set to `1` by default. The other parameters passed to `CreateEffect` are used for glowing buttons, [options](./options.md) or conditional loading based on [project](./project.md).
+In the above example, the overlay is simply defined by its spell ID `59052` and its overlay definition `overlay = { texture = "rime", location = "Top" }`, the rest is implied e.g., scale is set to `1` by default. The other parameters passed to `CreateEffect` are used for glowing buttons, [options](./Options) or conditional loading based on [project](./Project).

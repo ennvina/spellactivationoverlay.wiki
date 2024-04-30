@@ -1,4 +1,4 @@
-A **conflict** is a situation where two or more effects cause an issue when they happen at the same time. So far, it exclusively concerns [overlays](./overlay.md).
+A **conflict** is a situation where two or more effects cause an issue when they happen at the same time. So far, it exclusively concerns [overlays](./Overlay).
 
 ## Conflict matrix
 

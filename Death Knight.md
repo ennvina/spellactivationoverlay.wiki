@@ -1,4 +1,4 @@
-The [**Death Knight**](https://warcraft.wiki.gg/wiki/Death_knight) class was introduced in [Wrath of the Lich King](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Wrath_of_the_Lich_King). The class is excluded from [flavors](./flavor.md) prior to Wrath Classic.
+The [**Death Knight**](https://warcraft.wiki.gg/wiki/Death_knight) class was introduced in [Wrath of the Lich King](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Wrath_of_the_Lich_King). The class is excluded from [flavors](./Flavor) prior to Wrath Classic.
 
 For more information about issues and pull requests related to Death Knights, please visit https://github.com/ennvina/spellactivationoverlay/issues?q=label%3A%22death+knight%22
 
@@ -21,7 +21,7 @@ The addon fully supports Death Knight effects for Wrath of the Lich King.
 
 ### Conflict matrix
 
-There is no [conflict](./conflict.md) in Wrath Classic because there are only two overlays, and each one is displayed at a different location.
+There is no [conflict](./Conflict) in Wrath Classic because there are only two overlays, and each one is displayed at a different location.
 
 ## Cataclysm
 

@@ -1,4 +1,4 @@
-> _This article is a draft concerning a playable class. Please read [Death Knight](./death_knight.md) to get an idea of what can be written in this kind of article._
+> _This article is a draft concerning a playable class. Please read [Death Knight](./Death Knight) to get an idea of what can be written in this kind of article._
 
 The [**Paladin**](https://warcraft.wiki.gg/wiki/Paladin) class exists since the very beginning of the game.
 
