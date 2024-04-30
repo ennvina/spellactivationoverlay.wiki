@@ -12,7 +12,7 @@ Lists below summarize all available overlays. Unless otherwise stated, an overla
 
 ### Death Knight
 
-> _Main article: [Death Knight](./Death Knight)_
+> _Main article: [Death Knight](./Death-Knight)_
 
 The following overlays are supported for Death Knight:
 - Rime
@@ -201,7 +201,7 @@ function SAO.RegisterAura(self, name, stacks, spellID, texture, positions, scale
 - **stacks** is the number of stacks to trigger the aura, or 0 to trigger at any stacks
 - **texture** is not quite the same as texture path passed to the `ShowAllOverlays` function
 - **positions**, **scale**, **r**, **g**, **b**, **autoPulse** and **combatOnly** are passed as is to `ShowAllOverlays`
-- **glowIDs** is the optional list of glowing button IDs for the [glowing button](./Glowing Button) functionality
+- **glowIDs** is the optional list of glowing button IDs for the [glowing button](./Glowing-Button) functionality
 
 The `texture` parameter is either:
 - the empty string, which means "do not display an overlay"

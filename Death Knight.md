@@ -25,7 +25,7 @@ There is no [conflict](./Conflict) in Wrath Classic because there are only two o
 
 ## Cataclysm
 
-The addon almost fully supports Death Knight effects for Cataclysm. The full list is detailed in #232.
+The addon almost fully supports Death Knight effects for Cataclysm. The full list is detailed in [#232](../issues/232).
 
 ### Spell Alerts
 
@@ -46,9 +46,9 @@ The addon almost fully supports Death Knight effects for Cataclysm. The full lis
 - Frost Strike (Frost), during Killing Machine (Frost)
 - Death Coil, during Sudden Doom (Unholy)
 
-\* Rune Strike currently does not detect current presence, cf. #229.
+\* Rune Strike currently does not detect current presence, cf. [#229](../issues/229).
 
-There is currently no glowing button for Bone Shield. This will have to wait for #231.
+There is currently no glowing button for Bone Shield. This will have to wait for [#231](../issues/231).
 
 ### Conflict matrix
 
