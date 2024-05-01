@@ -27,7 +27,7 @@ There is no [conflict](./Conflict) in Wrath Classic because there are only two o
 
 ## Cataclysm
 
-The addon almost fully supports Death Knight effects for Cataclysm. The full list is detailed in [#232](../issues/232).
+The addon almost fully supports Death Knight effects for Cataclysm, as detailed in [#232](../issues/232).
 
 ### Spell Alerts
 

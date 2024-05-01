@@ -58,7 +58,7 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 
 ## Cataclysm
 
-The addon partially supports Paladin effects for Cataclysm. The full list is detailed in [#242](../issues/242).
+The addon partially supports Paladin effects for Cataclysm, as detailed in [#242](../issues/242).
 
 ### Spell Alerts
 

@@ -97,7 +97,7 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 
 ## Cataclysm
 
-The addon partially supports Druid effects for Cataclysm. The full list is detailed in [#246](../issues/246).
+The addon fully supports Druid effects for Cataclysm, as detailed in [#246](../issues/246).
 
 ### Spell Alerts
 
@@ -106,9 +106,7 @@ The addon partially supports Druid effects for Cataclysm. The full list is detai
 - Solar Eclipse (Balance), displayed Right
 - Shooting Stars (Balance), displayed Top
 - Predatory Strikes (Feral), displayed Top
-- Fury of Stormrage (Restoration), displayed Top\*
-
-\* unsupported yet
+- Fury of Stormrage (Restoration), displayed Top
 
 Omen of Clarity is no longer a talent in Cataclysm, and can now be learned at level 20.
 
@@ -119,22 +117,20 @@ Original Eclipses in Cataclysm were displayed top-left and top-right. The addon 
 
 ### Glowing Buttons
 
-| Ability             | Triggered by                      |
-|:------------------- |:--------------------------------- |
-| Starfire            | Lunar Eclipse (Balance)           |
-| Wrath               | Solar Eclipse (Balance)           |
-| Starsurge (Balance) | Shooting Stars (Balance)          |
-| Regrowth            | Predatory Strikes (Feral)         |
-| Healing Touch       | Predatory Strikes (Feral)         |
-| Nourish             | Predatory Strikes (Feral)         |
-| Rebirth             | Predatory Strikes (Feral)         |
-| Wrath               | Predatory Strikes (Feral)         |
-| Entangling Roots    | Predatory Strikes (Feral)         |
-| Cyclone             | Predatory Strikes (Feral)         |
-| Hibernate           | Predatory Strikes (Feral)         |
-| Starfire            | Fury of Stormrage (Restoration)\* |
-
-\* unsupported yet
+| Ability             | Triggered by                    |
+|:------------------- |:------------------------------- |
+| Starfire            | Lunar Eclipse (Balance)         |
+| Wrath               | Solar Eclipse (Balance)         |
+| Starsurge (Balance) | Shooting Stars (Balance)        |
+| Regrowth            | Predatory Strikes (Feral)       |
+| Healing Touch       | Predatory Strikes (Feral)       |
+| Nourish             | Predatory Strikes (Feral)       |
+| Rebirth             | Predatory Strikes (Feral)       |
+| Wrath               | Predatory Strikes (Feral)       |
+| Entangling Roots    | Predatory Strikes (Feral)       |
+| Cyclone             | Predatory Strikes (Feral)       |
+| Hibernate           | Predatory Strikes (Feral)       |
+| Starfire            | Fury of Stormrage (Restoration) |
 
 ### Conflict matrix
 
