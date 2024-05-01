@@ -4,7 +4,7 @@ For more information about issues and pull requests related to Paladins, please 
 
 ## Classic Era
 
-The addon fully supports Paladin effects for Classic Era.
+The addon fully supports Paladin effects for Classic Era. Runes are only available on Season of Discovery.
 
 ### Spell Alerts
 
@@ -12,10 +12,12 @@ The addon fully supports Paladin effects for Classic Era.
 
 ### Glowing Buttons
 
-- Hammer of Wrath
-- Exorcism
-- Holy Shock (Holy)
-- Divine Storm, only on Season of Discovery
+| Ability             | Triggered by         |
+|:------------------- |:-------------------- |
+| Hammer of Wrath     | [counter](./Counter) |
+| Exorcism            | counter              |
+| Holy Shock (Holy)   | counter              |
+| Divine Storm (rune) | counter              |
 
 ### Conflict matrix
 
@@ -33,14 +35,16 @@ The addon fully supports Paladin effects for Wrath of the Lich King.
 
 ### Glowing Buttons
 
-- Hammer of Wrath
-- Exorcism
-- Holy Shock (Holy)
-- Divine Storm (Retribution)
-- Flash of Light, during Infusion of Light (Wrath)
-- Holy Light, during Infusion of Light (Wrath)
-- Exorcism, during The Art of War (Retribution)
-- Flash of Light, during The Art of War (Retribution)
+| Ability                    | Triggered by                 |
+|:-------------------------- |:---------------------------- |
+| Hammer of Wrath            | [counter](./Counter)         |
+| Exorcism                   | counter                      |
+| Holy Shock (Holy)          | counter                      |
+| Divine Storm (Retribution) | counter                      |
+| Flash of Light             | Infusion of Light (Holy)     |
+| Holy Light                 | Infusion of Light (Holy)     |
+| Exorcism                   | The Art of War (Retribution) |
+| Flash of Light             | The Art of War (Retribution) |
 
 ### Conflict matrix
 
@@ -71,25 +75,27 @@ The addon partially supports Paladin effects for Cataclysm. The full list is det
 
 ### Glowing Buttons
 
-- Hammer of Wrath
-- Exorcism
-- Holy Shock (Holy)
-- Divine Storm (Retribution)
-- Flash of Light, during Infusion of Light (Wrath)
-- Holy Light, during Infusion of Light (Wrath)
-- Divine Light, during Infusion of Light (Wrath)
-- Holy Radiance, during Infusion of Light (Wrath)
-- Holy Shock (Holy), during Daybreak (Holy)\*
-- Avenger's Shield (Protection), during Grand Crusader (Protection)\*
-- Shield of the Righteous, during Sacred Duty (Protection)\*
-- Exorcism, during The Art of War (Retribution)
-- Holy Light, during Crusade (Retribution)\*
-- all Holy Power abilities available to Retribution paladins, during Divine Purpose (Retribution)\*
-- Exorcism, during The Art of War (Retribution)
-- Crusader Strike, during Zealotry (Retribution)\*
+| Ability                       | Triggered by                   |
+|:----------------------------- |:------------------------------ |
+| Hammer of Wrath               | [counter](./Counter)           |
+| Exorcism                      | counter                        |
+| Holy Shock (Holy)             | counter                        |
+| Divine Storm (Retribution)    | counter                        |
+| Flash of Light                | Infusion of Light (Holy)       |
+| Holy Light                    | Infusion of Light (Holy)       |
+| Divine Light                  | Infusion of Light (Holy)       |
+| Holy Radiance                 | Infusion of Light (Holy)       |
+| Holy Shock                    | Daybreak\* (Holy)              |
+| Avenger's Shield (Protection) | Grand Crusader\* (Protection)  |
+| Shield of the Righteous       | Sacred Duty\* (Protection)     |
+| Exorcism                      | The Art of War (Retribution)   |
+| Holy Light                    | Crusade\* (Retribution)        |
+| all Holy Power abilities\*\*  | Divine Purpose\* (Retribution) |
+| Crusader Strike               | Zealotry\* (Retribution)       |
 
 \* unsupported yet
 
+\*\* all Holy Power abilities available to Retribution paladins
 
 ### Conflict matrix
 

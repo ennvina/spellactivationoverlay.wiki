@@ -13,11 +13,13 @@ The addon fully supports Death Knight effects for Wrath of the Lich King.
 
 ### Glowing Buttons
 
-- Rune Strike
-- Howling Blast (Frost), during Rime (Frost)
-- Icy Touch, during Killing Machine (Frost)
-- Frost Strike (Frost), during Killing Machine (Frost)
-- Howling Blast (Frost), during Killing Machine (Frost)
+| Ability               | Triggered by            |
+|:--------------------- |:----------------------- |
+| Rune Strike           | [counter](./Counter)    |
+| Howling Blast (Frost) | Rime (Frost)            |
+| Icy Touch             | Killing Machine (Frost) |
+| Frost Strike (Frost)  | Killing Machine (Frost) |
+| Howling Blast (Frost) | Killing Machine (Frost) |
 
 ### Conflict matrix
 
@@ -37,14 +39,16 @@ The addon almost fully supports Death Knight effects for Cataclysm. The full lis
 
 ### Glowing Buttons
 
-- Rune Strike\*
-- Blood Boil, during Crimson Scourge (Blood)
-- Rune Tap (Blood), during Will of the Necropolis (Blood)
-- Howling Blast (Frost), during Rime (Frost)
-- Icy Touch, during Rime (Frost)
-- Obliterate, during Killing Machine (Frost)
-- Frost Strike (Frost), during Killing Machine (Frost)
-- Death Coil, during Sudden Doom (Unholy)
+| Ability               | Triggered by                   |
+|:--------------------- |:------------------------------ |
+| Rune Strike\*         | [counter](./Counter)           |
+| Blood Boil            | Crimson Scourge (Blood)        |
+| Rune Tap (Blood)      | Will of the Necropolis (Blood) |
+| Howling Blast (Frost) | Rime (Frost)                   |
+| Icy Touch             | Rime (Frost)                   |
+| Obliterate            | Killing Machine (Frost)        |
+| Frost Strike (Frost)  | Killing Machine (Frost)        |
+| Death Coil            | Sudden Doom (Unholy)           |
 
 \* Rune Strike currently does not detect current presence, cf. [#229](../issues/229).
 
