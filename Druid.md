@@ -26,7 +26,7 @@ The addon fully supports Druid effects for Classic Era. Runes are only available
 
 ### Conflict matrix
 
-The [conflict matrix](./conflict.md#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
 | Top                      | Nature's Grace | Fury of Stormrage |
 | ------------------------ |:--------------:|:-----------------:|
@@ -77,7 +77,7 @@ The addon fully supports Druid effects for Wrath of the Lich King.
 
 ### Conflict matrix
 
-The [conflict matrix](./conflict.md#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
 | Top                       | Nature's Grace | Predator | Wrath of Elune | Elune's Wrath |
 | ------------------------- |:--------------:|:--------:|:--------------:|:-------------:|
@@ -138,7 +138,7 @@ Original Eclipses in Cataclysm were displayed top-left and top-right. The addon 
 
 ### Conflict matrix
 
-The [conflict matrix](./conflict.md#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
 | Top                             | Shooting Stars | Predatory Strikes | Fury of Stormrage |
 | ------------------------------- |:--------------:|:-----------------:|:-----------------:|

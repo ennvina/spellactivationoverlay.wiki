@@ -48,7 +48,7 @@ The addon fully supports Paladin effects for Wrath of the Lich King.
 
 ### Conflict matrix
 
-The [conflict matrix](./conflict.md#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
 | Left/Right                   | Infusion | Art of War | Soul Preserver |
 | ---------------------------- |:--------:|:----------:|:--------------:|
@@ -99,7 +99,7 @@ The addon partially supports Paladin effects for Cataclysm. The full list is det
 
 ### Conflict matrix
 
-The [conflict matrix](./conflict.md#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
 There is no conflict on Top because there is only one spell alert: Infusion of Light.
 

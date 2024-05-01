@@ -56,7 +56,7 @@ There is currently no glowing button for Bone Shield. This will have to wait for
 
 ### Conflict matrix
 
-The [conflict matrix](./conflict.md#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
 | Top                            | WoTN      | Rime      |
 | ------------------------------ |:---------:|:---------:|
