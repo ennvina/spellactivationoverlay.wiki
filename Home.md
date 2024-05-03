@@ -15,7 +15,7 @@ The table below lists advancement about official support for each class. More in
 | [Hunter](./Hunter)             | OK  | OK  | OK    | Partial support [(list)](../issues/256) |
 | [Mage](./Mage)                 | OK  | OK  | OK    | OK [(list)](../issues/216) |
 | [Paladin](./Paladin)           | OK  | OK  | OK    | Partial support [(list)](../issues/242) |
-| [Priest](./Priest)             | OK  | OK  | OK    | Minimal Support |
+| [Priest](./Priest)             | OK  | OK  | OK    | Partial support [(list)](../issues/261) |
 | [Rogue](./Rogue)               | OK  | OK  | OK    | Untested |
 | [Shaman](./Shaman)             | OK  | OK  | OK    | Ongoing Development |
 | [Warlock](./Warlock)           | OK  | OK  | OK    | Minimal Support |

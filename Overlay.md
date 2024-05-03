@@ -79,7 +79,7 @@ The following overlays are supported for Paladin:
 
 The following overlays are supported for Priest:
 - Surge of Light (Burning Crusade, Wrath, Cataclysm)
-- Serendipity (Season of Discovery, Wrath)
+- Serendipity (Season of Discovery, Wrath, Cataclysm)
 - Mind Spike (Season of Discovery)
 - Healing Trance / Soul Preserver (Wrath)
 
