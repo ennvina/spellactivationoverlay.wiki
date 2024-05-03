@@ -72,7 +72,6 @@ The addon partially supports Paladin effects for Cataclysm, as detailed in [#242
 
 \*\* different from Wrath of the Lich King
 
-
 ### Glowing Buttons
 
 | Ability                       | Triggered by                   |

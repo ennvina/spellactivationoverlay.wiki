@@ -10,13 +10,13 @@ The table below lists advancement about official support for each class. More in
 
 | Class                          | Era | SoD | Wrath | Cata |
 |:------------------------------ |:--- |:--- |:----- |:---- |
-| [Death Knight](./Death-Knight) | N/A | N/A | OK    | [Advanced support](../issues/232) |
-| [Druid](./Druid)               | OK  | OK  | OK    | [OK](../issues/246) |
-| [Hunter](./Hunter)             | OK  | OK  | OK    | Untested |
-| [Mage](./Mage)                 | OK  | OK  | OK    | [OK](../issues/216) |
-| [Paladin](./Paladin)           | OK  | OK  | OK    | [Partial support](../issues/242) |
+| [Death Knight](./Death-Knight) | N/A | N/A | OK    | Advanced support [(list)](../issues/232) |
+| [Druid](./Druid)               | OK  | OK  | OK    | OK [(list)](../issues/246) |
+| [Hunter](./Hunter)             | OK  | OK  | OK    | Partial support [(list)](../issues/256) |
+| [Mage](./Mage)                 | OK  | OK  | OK    | OK [(list)](../issues/216) |
+| [Paladin](./Paladin)           | OK  | OK  | OK    | Partial support [(list)](../issues/242) |
 | [Priest](./Priest)             | OK  | OK  | OK    | Minimal Support |
 | [Rogue](./Rogue)               | OK  | OK  | OK    | Untested |
-| [Shaman](./Shaman)             | OK  | OK  | OK    | [Ongoing Development](../pull/241) |
+| [Shaman](./Shaman)             | OK  | OK  | OK    | Ongoing Development |
 | [Warlock](./Warlock)           | OK  | OK  | OK    | Minimal Support |
 | [Warrior](./Warrior)           | OK  | OK  | OK    | Partial Support |

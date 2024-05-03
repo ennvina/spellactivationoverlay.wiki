@@ -32,7 +32,7 @@ The following overlays are supported for Druid:
 - Nature's Grace (Wrath)
 - Wrath of Elune (Wrath)
 - Elune's Wrath (Wrath)
-- Fury of Stormrage (Season of Discovery)
+- Fury of Stormrage (Season of Discovery, Cataclysm)
 - Healing Trance / Soul Preserver (Wrath)
 
 ### Hunter
@@ -40,7 +40,8 @@ The following overlays are supported for Druid:
 > _Main article: [Hunter](./Hunter)_
 
 The following overlays are supported for Hunter:
-- Improved Steady Shot (Wrath, Cataclysm)
+- Improved Steady Shot (Wrath)
+- Master Marksman (Cataclysm)
 - Lock and Load (Season of Discovery, Wrath, Cataclysm)
 - Flanking Strike (Season of Discovery)
 - Cobra Strikes (Season of Discovery)
