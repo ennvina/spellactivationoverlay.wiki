@@ -1,5 +1,96 @@
-> _This article is a draft concerning a playable class. Please read [Death Knight](./Death-Knight) to get an idea of what can be written in this kind of article._
-
 The [**Hunter**](https://warcraft.wiki.gg/wiki/Hunter) class exists since the very beginning of the game.
 
 For more information about issues and pull requests related to Hunters, please visit https://github.com/ennvina/spellactivationoverlay/issues?q=label%3Ahunter
+
+## Classic Era
+
+The addon fully supports Hunter effects for Classic Era. Runes are only available on Season of Discovery.
+
+### Spell Alerts
+
+- Lock and Load (rune), displayed Top
+- Flanking Strike (rune), displayed Left/Right
+- Cobra Strikes (rune), displayed Left/Right
+
+### Glowing Buttons
+
+| Ability                  | Triggered by         |
+|:------------------------ |:-------------------- |
+| Mongoose Bite            | [counter](./Counter) |
+| Counterattack (Survival) | counter              |
+| Flanking Strike (rune)   | counter              |
+
+### Conflict matrix
+
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+
+There is no conflict on Top because there is only one spell alert: Lock and Load.
+
+| Left/Right                   | Flanking Strike | Cobra Strikes |
+| ---------------------------- |:---------------:|:-------------:|
+| Flanking Strike (rune)       |                 | Scaled        |
+| Cobra Strikes (rune)         | Scaled          |               |
+
+## Wrath of the Lich King
+
+The addon fully supports Hunter effects for Wrath of the Lich King.
+
+### Spell Alerts
+
+- Improved Steady Shot (Marksmanship), displayed Top
+- Lock and Load (Survival), displayed Top
+
+### Glowing Buttons
+
+| Ability                     | Triggered by                        |
+|:--------------------------- |:----------------------------------- |
+| Kill Shot                   | [counter](./Counter)                |
+| Counterattack               | counter                             |
+| Aimed Shot (Marksmanship)   | Improved Steady Shot (Marksmanship) |
+| Arcane Shot                 | Improved Steady Shot (Marksmanship) |
+| Chimera Shot (Marksmanship) | Improved Steady Shot (Marksmanship) |
+| Arcane Shot                 | Lock and Load (Survival)            |
+| Explosive Shot              | Lock and Load (Survival)            |
+
+### Conflict matrix
+
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+
+| Left/Right                          | Improved SS | Lock and Load |
+| ----------------------------------- |:-----------:|:-------------:|
+| Improved Steady Shot (Marksmanship) |             | Uncommon      |
+| Lock and Load (Survival)            | Uncommon    |               |
+
+## Cataclysm
+
+The addon partially supports Hunter effects for Cataclysm, as detailed in [#256](../issues/256).
+
+### Spell Alerts
+
+- Master Marksman (Marksmanship), displayed Top
+- Lock and Load (Survival), displayed Top
+
+### Glowing Buttons
+
+| Ability                   | Triggered by                     |
+|:------------------------- |:-------------------------------- |
+| Kill Shot                 | [counter](./Counter)             |
+| Counterattack             | counter                          |
+| Kill Command              | Killing Streak\* (Beast Mastery) |
+| Aimed Shot (Marksmanship) | Rapid Killing\* (Marksmanship)   |
+| Steady Shot               | Rapid Killing\* (Marksmanship)   |
+| Cobra Shot                | Rapid Killing\* (Marksmanship)   |
+| Multi-Shot                | Bombardment\* (Marksmanship)     |
+| Aimed Shot (Marksmanship) | Master Marksman (Marksmanship)   |
+| Explosive Shot            | Lock and Load (Survival)         |
+
+\* unsupported yet
+
+### Conflict matrix
+
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+
+| Top                            | Master Marksman | Lock and Load |
+| ------------------------------ |:---------------:|:-------------:|
+| Master Marksman (Marksmanship) |                 | Too deep      |
+| Lock and Load (Survival)       | Too deep        |               |
