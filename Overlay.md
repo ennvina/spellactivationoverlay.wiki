@@ -88,7 +88,7 @@ The following overlays are supported for Priest:
 > _Main article: [Rogue](./Rogue)_
 
 The following overlay is supported for Rogue:
-- Riposte
+- Riposte (Classic Era, Burning Crusade, Wrath)
 
 ### Shaman
 
