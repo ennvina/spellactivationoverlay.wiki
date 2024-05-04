@@ -36,4 +36,22 @@ There is no [conflict](./Conflict) on Top because there is only one spell alert:
 
 ## Cataclysm
 
-The addon does nothing for Rogue in Cataclysm, as detailed in [#264](../issues/264).
+The addon partially supports Rogue effects in Cataclysm, as detailed in [#264](../issues/264).
+
+### Spell Alerts
+
+_None_
+
+### Glowing Buttons
+
+| Ability  | Triggered by                                                  |
+|:-------- |:------------------------------------------------------------- |
+| Backstab | [counter](./Counter), with Murderous Intent\* (Assassination) |
+
+\* unsupported yet
+
+### Conflict matrix
+
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+
+There is no conflict because the Rogue does not have any spell alert.
