@@ -17,6 +17,6 @@ The table below lists advancement about official support for each class. More in
 | [Paladin](./Paladin)           | OK  | OK  | OK    | Partial support [(list)](../issues/242) |
 | [Priest](./Priest)             | OK  | OK  | OK    | Partial support [(list)](../issues/261) |
 | [Rogue](./Rogue)               | OK  | OK  | OK    | Partial support [(list)](../issues/264) |
-| [Shaman](./Shaman)             | OK  | OK  | OK    | Ongoing Development |
-| [Warlock](./Warlock)           | OK  | OK  | OK    | Minimal Support |
-| [Warrior](./Warrior)           | OK  | OK  | OK    | Partial Support |
+| [Shaman](./Shaman)             | OK  | OK  | OK    | OK [(list)](../issues/267) |
+| [Warlock](./Warlock)           | OK  | OK  | OK    | OK [(list)](../issues/269) |
+| [Warrior](./Warrior)           | OK  | OK  | OK    | Partial support [(list)](../issues/272) |
