@@ -69,6 +69,7 @@ The addon partially supports Hunter effects for Cataclysm, as detailed in [#256]
 
 - Master Marksman (Marksmanship), displayed Top
 - Lock and Load (Survival), displayed Top
+- Burning Adrenaline (Firelands 4pc), displayed Left/Right
 
 ### Glowing Buttons
 
