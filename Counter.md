@@ -13,7 +13,7 @@ The simplest form of counter is making a button glow when the ability is usable.
 
 But sometimes, a player may want to know that the ability _could_ be usable after something unrelated to the trigger itself. For example, when a target dodges a Warrior attack, the Warrior is allowed to cast Overpower, but only in Battle Stance. In this case, some Warriors might want to know the ability is usable even if they are not in Battle Stance. At this very moment, the Warrior cannot cast Overpower, but it "only" requires switching stance.
 
-For this reason, some counters do not exclusively rely on the _availability_ of their respective ability. Rather, they can rely on they _potential availability_. It is common to provide an option for such counters, to either glow the button when it really is available now, or to make it glow when the main trigger happened.
+For this reason, some counters do not exclusively rely on the _immediate availability_ of their respective ability. Rather, they can rely on their _potential availability_. It is common to provide an option for such counters, to either glow the button when it really is available now, or to make it glow when the main trigger happened.
 
 ## Combat-only
 
