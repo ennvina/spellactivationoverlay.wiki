@@ -13,6 +13,7 @@ The addon fully supports Druid effects for Classic Era. Runes are only available
 - Fury of Stormrage (rune), displayed Top
 - Lunar Eclipse (rune), displayed Left\*
 - Solar Eclipse (rune), displayed Right\*
+- Swiftbloom (Scarlet Enclave 2pc), displayed Top
 
 \* each Eclipse is displayed on one side only
 
@@ -21,17 +22,22 @@ The addon fully supports Druid effects for Classic Era. Runes are only available
 | Ability       | Triggered by             |
 |:------------- |:------------------------ |
 | Healing Touch | Fury of Stormrage (rune) |
+| Nourish       | Fury of Stormrage (rune) |
 | Starfire      | Lunar Eclipse (rune)     |
 | Wrath         | Solar Eclipse (rune)     |
+| Healing Touch | Swiftbloom (item)        |
+| Nourish       | Swiftbloom (item)        |
+| Regrowth      | Swiftbloom (item)        |
 
 ### Conflict matrix
 
 The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
-| Top                      | Nature's Grace | Fury of Stormrage |
-| ------------------------ |:--------------:|:-----------------:|
-| Nature's Grace (Balance) |                | Scaled            |
-| Fury of Stormrage (rune) | Scaled         |                   |
+| Top                      | Nature's Grace | Fury of Stormrage | Swiftbloom |
+| ------------------------ |:--------------:|:-----------------:|:----------:|
+| Nature's Grace (Balance) |                | Scaled            | Uncommon   |
+| Fury of Stormrage (rune) | Scaled         |                   | Scaled     |
+| Swiftbloom (item)        | Uncommon       | Scaled            |            |
 
 | Left/Right                   | Omen     | Lunar       | Solar       |
 | ---------------------------- |:--------:|:-----------:|:-----------:|
