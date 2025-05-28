@@ -74,23 +74,23 @@ The addon partially supports Paladin effects for Cataclysm, as detailed in [#242
 
 ### Glowing Buttons
 
-| Ability                       | Triggered by                   |
-|:----------------------------- |:------------------------------ |
-| Hammer of Wrath               | [counter](./Counter)           |
-| Exorcism                      | counter                        |
-| Holy Shock (Holy)             | counter                        |
-| Divine Storm (Retribution)    | counter                        |
-| Flash of Light                | Infusion of Light (Holy)       |
-| Holy Light                    | Infusion of Light (Holy)       |
-| Divine Light                  | Infusion of Light (Holy)       |
-| Holy Radiance                 | Infusion of Light (Holy)       |
-| Holy Shock                    | Daybreak\* (Holy)              |
-| Avenger's Shield (Protection) | Grand Crusader\* (Protection)  |
-| Shield of the Righteous       | Sacred Duty\* (Protection)     |
-| Exorcism                      | The Art of War (Retribution)   |
-| Holy Light                    | Crusade\* (Retribution)        |
-| all Holy Power abilities\*\*  | Divine Purpose\* (Retribution) |
-| Crusader Strike               | Zealotry\* (Retribution)       |
+| Ability                       | Triggered by                 |
+|:----------------------------- |:---------------------------- |
+| Hammer of Wrath               | [counter](./Counter)         |
+| Exorcism                      | counter                      |
+| Holy Shock (Holy)             | counter                      |
+| Divine Storm (Retribution)    | counter                      |
+| Flash of Light                | Infusion of Light (Holy)     |
+| Holy Light                    | Infusion of Light (Holy)     |
+| Divine Light                  | Infusion of Light (Holy)     |
+| Holy Radiance                 | Infusion of Light (Holy)     |
+| Holy Shock                    | Daybreak (Holy)              |
+| Avenger's Shield (Protection) | Grand Crusader (Protection)  |
+| Shield of the Righteous       | Sacred Duty\* (Protection)   |
+| Exorcism                      | The Art of War (Retribution) |
+| Holy Light                    | Crusade (Retribution)        |
+| all Holy Power abilities\*\*  | Divine Purpose (Retribution) |
+| Crusader Strike               | Zealotry\* (Retribution)     |
 
 \* unsupported yet
 
@@ -107,3 +107,23 @@ There is no conflict on Top because there is only one spell alert: Infusion of L
 | Daybreak (Holy)              |          | Too deep   | Too deep       |
 | Grand Crusader (Protection)  | Too deep | Too deep   |                |
 | The Art of War (Retribution) | Too deep |            | Too deep       |
+
+## Mists of Pandaria
+
+The addon partially supports Paladin effects for Mists of Pandaria.
+
+### Spell Alerts
+
+- _none_
+
+### Glowing Buttons
+
+| Ability           | Triggered by         |
+|:----------------- |:-------------------- |
+| Hammer of Wrath   | [counter](./Counter) |
+| Exorcism          | counter              |
+| Holy Shock (Holy) | counter              |
+
+### Conflict matrix
+
+There is no [conflict](./Conflict) in Mists of Pandaria because there are no spell alerts for now.
