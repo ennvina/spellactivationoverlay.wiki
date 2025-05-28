@@ -11,6 +11,7 @@ There are usually two tables: one for Top and one for Left/Right.
 Each table cell may be one of the following texts:
 - _empty cell_ is reserved for diagonal cells of effects comparing to themselves
 - **Too deep** when effects are so deep in their respective tree that a player cannot pick them both
+- **Different spec** when effects are triggered by different specializations
 - **Exclusive** when effects cannot happen at the same time due to game mechanics, for example in Wrath of the Lich King, a Balance Druid can either have a Solar Eclipse or Lunar Eclipse, but never both at the same time
 - **Uncommon** when effects should not happen simultaneously in standard builds, but players experimenting uncommon combinations may end up having a conflict
 - **Scaled** when one effect was scaled up or down to let effects coexist in the same location, while still be able to see them both
