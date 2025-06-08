@@ -151,5 +151,45 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 | Left/Right                   | Omen     | Lunar     | Solar     |
 | ---------------------------- |:--------:|:---------:|:---------:|
 | Omen of Clarity (Balance)    |          | Priority  | Priority  |
-| Lunar Eclipse (rune)         | Priority |           | Exclusive |
-| Solar Eclipse (rune)         | Priority | Exclusive |           |
+| Lunar Eclipse                | Priority |           | Exclusive |
+| Solar Eclipse                | Priority | Exclusive |           |
+
+## Mists of Pandaria
+
+The addon fully supports Druid effects for Mists of Pandaria.
+
+### Spell Alerts
+
+- Omen of Clarity (Feral), displayed Left/Right
+- Omen of Clarity (Restoration), displayed Left/Right
+- Lunar Eclipse (Balance), displayed Left
+- Solar Eclipse (Balance), displayed Right
+- Shooting Stars (Balance), displayed Top
+- Predatory Strikes (Feral), displayed Top
+- Tooth and Claw (Guardian), displayed Top
+
+### Glowing Buttons
+
+| Ability          | Triggered by              |
+|:---------------- |:------------------------- |
+| Healing Touch    | Predatory Strikes (Feral) |
+| Rebirth          | Predatory Strikes (Feral) |
+| Entangling Roots | Predatory Strikes (Feral) |
+| Hibernate        | Predatory Strikes (Feral) |
+
+### Conflict matrix
+
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+
+| Top                       | Shooting Stars | Predatory Strikes | Tooth and Claw |
+| ------------------------- |:--------------:|:-----------------:|:--------------:|
+| Shooting Stars (Balance)  |                | Different Spec    | Different Spec |
+| Predatory Strikes (Feral) | Different Spec |                   | Different Spec |
+| Tooth and Claw (Guardian) | Different Spec | Different Spec    |                |
+
+| Left/Right                    | Omen (Feral)   | Omen (Resto)   | Lunar          | Solar          |
+| ----------------------------- |:--------------:|:--------------:|:--------------:|:--------------:|
+| Omen of Clarity (Feral)       |                | Different Spec | Different Spec | Different Spec |
+| Omen of Clarity (Restoration) | Different Spec |                | Different Spec | Different Spec |
+| Lunar Eclipse (rune)          | Different Spec | Different Spec |                | Exclusive      |
+| Solar Eclipse (rune)          | Different Spec | Different Spec | Exclusive      |                |
