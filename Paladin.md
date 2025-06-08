@@ -62,13 +62,12 @@ The addon partially supports Paladin effects for Cataclysm, as detailed in [#242
 
 ### Spell Alerts
 
+- Charges of Holy Power, displayed Left/Right
 - Infusion of Light (Holy), displayed Top\*\*
-- Daybreak (Holy), displayed Left/Right\*
-- Grand Crusader (Protection), displayed Left/Right\*
+- Daybreak (Holy), displayed Left/Right
+- Grand Crusader (Protection), displayed Left/Right
 - The Art of War (Retribution), displayed Left/Right
-- Divine Purpose (Retribution), position TBD\*
-
-\* unsupported yet
+- Divine Purpose (Retribution), displayed Top
 
 \*\* different from Wrath of the Lich King
 
@@ -100,13 +99,17 @@ The addon partially supports Paladin effects for Cataclysm, as detailed in [#242
 
 The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
-There is no conflict on Top because there is only one spell alert: Infusion of Light.
+| Top                          | Infusion of Light | Divine Purpose |
+| ---------------------------- |:-----------------:|:--------------:|
+| Infusion of Light (Holy)     |                   | Too deep       |
+| Divine Purpose (Retribution) | Too deep          |                |
 
-| Left/Right                   | Daybreak | Art of War | Grand Crusader |
-| ---------------------------- |:--------:|:----------:|:--------------:|
-| Daybreak (Holy)              |          | Too deep   | Too deep       |
-| Grand Crusader (Protection)  | Too deep | Too deep   |                |
-| The Art of War (Retribution) | Too deep |            | Too deep       |
+| Left/Right                   | HolyPower | Daybreak | Grand Crusader | Art of War     |
+| ---------------------------- |:---------:|:--------:|:--------------:|:--------------:|
+| Charges of Holy Power        |           | Scaled   | Scaled         | Scaled         |
+| Daybreak (Holy)              | Scaled    |          | Too deep       | Too deep       |
+| Grand Crusader (Protection)  | Scaled    | Too deep | Too deep       |                |
+| The Art of War (Retribution) | Scaled    | Too deep |                | Too deep       |
 
 ## Mists of Pandaria
 
@@ -114,16 +117,51 @@ The addon partially supports Paladin effects for Mists of Pandaria.
 
 ### Spell Alerts
 
-- _none_
+- Charges of Holy Power, displayed Left/Right
+- Infusion of Light (Holy), displayed Top
+- Daybreak (Holy), displayed Left/Right
+- Grand Crusader (Protection), displayed Left/Right
+- Divine Purpose (Retribution), displayed Top
 
 ### Glowing Buttons
 
-| Ability           | Triggered by         |
-|:----------------- |:-------------------- |
-| Hammer of Wrath   | [counter](./Counter) |
-| Exorcism          | counter              |
-| Holy Shock (Holy) | counter              |
+| Ability                       | Triggered by                 |
+|:----------------------------- |:---------------------------- |
+| Hammer of Wrath               | [counter](./Counter)         |
+| Exorcism                      | counter                      |
+| Holy Shock (Holy)             | counter                      |
+| Divine Storm                  | 3 Holy Power                 |
+| Eternal Flame                 | 3 Holy Power                 |
+| Inquisition                   | 3 Holy Power                 |
+| Light of Dawn                 | 3 Holy Power                 |
+| Shield of the Righteous       | 3 Holy Power                 |
+| Templar's Verdict             | 3 Holy Power                 |
+| Word of Glory                 | 3 Holy Power                 |
+| Holy Light                    | Infusion of Light (Holy)     |
+| Divine Light                  | Infusion of Light (Holy)     |
+| Holy Radiance                 | Infusion of Light (Holy)     |
+| Holy Shock                    | Daybreak (Holy)              |
+| Avenger's Shield (Protection) | Grand Crusader (Protection)  |
+| Divine Storm                  | Divine Purpose (Retribution) |
+| Eternal Flame                 | Divine Purpose (Retribution) |
+| Inquisition                   | Divine Purpose (Retribution) |
+| Light of Dawn                 | Divine Purpose (Retribution) |
+| Shield of the Righteous       | Divine Purpose (Retribution) |
+| Templar's Verdict             | Divine Purpose (Retribution) |
+| Word of Glory                 | Divine Purpose (Retribution) |
+| Flash of Light                | Supplication (Passive)       |
 
 ### Conflict matrix
 
-There is no [conflict](./Conflict) in Mists of Pandaria because there are no spell alerts for now.
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+
+| Top                          | Infusion of Light | Divine Purpose |
+| ---------------------------- |:-----------------:|:--------------:|
+| Infusion of Light (Holy)     |                   | Different Spec |
+| Divine Purpose (Retribution) | Different Spec    |                |
+
+| Left/Right                   | Holy Power | Daybreak       | Grand Crusader |
+| ---------------------------- |:----------:|:--------------:|:--------------:|
+| Charges of Holy Power        |            | Scaled         | Scaled         |
+| Daybreak (Holy)              | Scaled     |                | Different Spec |
+| Grand Crusader (Protection)  | Scaled     | Different Spec |                |
