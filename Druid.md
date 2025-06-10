@@ -167,6 +167,8 @@ The addon fully supports Druid effects for Mists of Pandaria.
 - Shooting Stars (Balance), displayed Top
 - Predatory Strikes (Feral), displayed Top
 - Tooth and Claw (Guardian), displayed Top
+- Dream of Cenarius (Guardian), displayed Left/Right
+- Dream of Cenarius (Feral), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -187,9 +189,13 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 | Predatory Strikes (Feral) | Different Spec |                   | Different Spec |
 | Tooth and Claw (Guardian) | Different Spec | Different Spec    |                |
 
-| Left/Right                    | Omen (Feral)   | Omen (Resto)   | Lunar          | Solar          |
-| ----------------------------- |:--------------:|:--------------:|:--------------:|:--------------:|
-| Omen of Clarity (Feral)       |                | Different Spec | Different Spec | Different Spec |
-| Omen of Clarity (Restoration) | Different Spec |                | Different Spec | Different Spec |
-| Lunar Eclipse (rune)          | Different Spec | Different Spec |                | Exclusive      |
-| Solar Eclipse (rune)          | Different Spec | Different Spec | Exclusive      |                |
+| Left/Right                    | Omen (Feral)   | Omen (Resto)   | Lunar          | Solar          | Cenarius (Guardian) | Cenarius (Feral) | 
+| ----------------------------- |:--------------:|:--------------:|:--------------:|:--------------:|:-------------------:|:----------------:|
+| Omen of Clarity (Feral)       |                | Different Spec | Different Spec | Different Spec | Different Spec      | Scaled\*         |
+| Omen of Clarity (Restoration) | Different Spec |                | Different Spec | Different Spec | Different Spec      | Different Spec   |
+| Lunar Eclipse (rune)          | Different Spec | Different Spec |                | Exclusive      | Different Spec      | Different Spec   |
+| Solar Eclipse (rune)          | Different Spec | Different Spec | Exclusive      |                | Different Spec      | Different Spec   |
+| Dream of Cenarius (Guardian)  | Different Spec | Different Spec | Different Spec | Different Spec |                     | Different Spec   |
+| Dream of Cenarius (Feral)     | Scaled\*       | Different Spec | Different Spec | Different Spec | Different Spec      |                  |
+
+\* Omen of Clarity (Feral) and Dream of Cenarius (Feral) have different scale factors but they still slightly overlap with each other. Using scale factors to make them not overlap at all would have resulted in weird visuals. The Omen of Clarity visuals has been setup to be always displayed on top of Dream of Cenarius visuals, which works well due to how their respective visuals are designed.
