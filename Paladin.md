@@ -113,7 +113,7 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 
 ## Mists of Pandaria
 
-The addon partially supports Paladin effects for Mists of Pandaria.
+The addon fully supports Paladin effects for Mists of Pandaria.
 
 ### Spell Alerts
 
