@@ -95,3 +95,28 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 | ------------------------------ |:---------------:|:-------------:|
 | Master Marksman (Marksmanship) |                 | Too deep      |
 | Lock and Load (Survival)       | Too deep        |               |
+
+## Mists of Pandaria
+
+The addon fully supports Hunter effects for Mists of Pandaria.
+
+### Spell Alerts
+
+- Master Marksman (Marksmanship), displayed Top
+- Lock and Load (Survival), displayed Top
+- Thrill of the Hunt (talent), displayed Left/Right
+
+### Glowing Buttons
+
+There are no glowing buttons, because the game client already glows buttons natively in Mists of Pandaria.
+
+### Conflict matrix
+
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+
+| Top                            | Master Marksman | Lock and Load  |
+| ------------------------------ |:---------------:|:--------------:|
+| Master Marksman (Marksmanship) |                 | Different Spec |
+| Lock and Load (Survival)       | Different Spec  |                |
+
+There is no conflict for Left/Right because there is only one spell alert: Thrill of the Hunt.
