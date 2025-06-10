@@ -133,7 +133,7 @@ Ultimately, an overlay is displayed using the `SpellActivationOverlay` engine, b
 The lowest level display function is performed by:
 
 ```lua
-function SpellActivationOverlay_ShowOverlay(self, spellID, texturePath, position, scale, r, g, b, vFlip, hFlip, cw, autoPulse, forcePulsePlay, endTime, combatOnly)
+function SpellActivationOverlay_ShowOverlay(self, spellID, texturePath, position, scale, r, g, b, vFlip, hFlip, cw, autoPulse, forcePulsePlay, endTime, combatOnly, extra)
 ```
 
 - **self** is the SpellActivationOverlay frame, which is the main frame of the addon
@@ -148,6 +148,7 @@ function SpellActivationOverlay_ShowOverlay(self, spellID, texturePath, position
 - **forcePulsePlay** is an optional flag telling to start the pulse animation right away; default is false
 - **endTime** is an optional time value, based on [GetTime](https://warcraft.wiki.gg/wiki/API_GetTime) measurement, indicating when the effect will expire inevitably; default is `nil`, meaning the effect has no set expiration time, either because we don't know its duration, or because it has a virtually infinite duration
 - **combatOnly** is an optional flag telling that the effect is intended only for combat and shall quickly fade out after leaving combat; default is false
+- **extra** is an optional table that defines advanced parameters, it has been added to avoid multiplying individual parameters to the already long list of params; default is nil
 
 The list of predefined locations is setup in the `overlay.SetGeometry` function. Strings are case-insensitive. Source code always uses e.g. `"Top"` instead of `"TOP"`:
 - `"CENTER"`
@@ -164,7 +165,7 @@ In practice, the only ones that are used are: `"TOP"`, `"LEFT"` and `"RIGHT"`. `
 
 The `SpellActivationOverlay_ShowOverlay` function is internal and shall not be called directly. The one true function that shall be called to display an overlay is:
 ```lua
-function SpellActivationOverlay_ShowAllOverlays(self, spellID, texturePath, positions, scale, r, g, b, autoPulse, forcePulsePlay, endTime, combatOnly)
+function SpellActivationOverlay_ShowAllOverlays(self, spellID, texturePath, positions, scale, r, g, b, autoPulse, forcePulsePlay, endTime, combatOnly, extra)
 ```
 Its parameters are almost identical to `SpellActivationOverlay_ShowOverlay` but positioning, flipping and rotating is defined in a single string. The `positions` string can either use one of the predefined locations (see above list), or one of the predefined complex locations using the `complexLocationTable`.
 - `"RIGHT (FLIPPED)"`
