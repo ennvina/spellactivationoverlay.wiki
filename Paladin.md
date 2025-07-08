@@ -122,6 +122,7 @@ The addon fully supports Paladin effects for Mists of Pandaria.
 - Daybreak (Holy), displayed Left/Right
 - Grand Crusader (Protection), displayed Left/Right
 - Divine Purpose (Retribution), displayed Top
+- The Art of War (Retribution), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -160,8 +161,10 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 | Infusion of Light (Holy)     |                   | Different Spec |
 | Divine Purpose (Retribution) | Different Spec    |                |
 
-| Left/Right                   | Holy Power | Daybreak       | Grand Crusader |
-| ---------------------------- |:----------:|:--------------:|:--------------:|
-| Charges of Holy Power        |            | Scaled         | Scaled         |
-| Daybreak (Holy)              | Scaled     |                | Different Spec |
-| Grand Crusader (Protection)  | Scaled     | Different Spec |                |
+| Left/Right                   | Holy Power | Daybreak       | Grand Crusader | The Art of War |
+| ---------------------------- |:----------:|:--------------:|:--------------:|:--------------:|
+| Charges of Holy Power        |            | Scaled         | Scaled         | Scaled         |
+| Daybreak (Holy)              | Scaled     |                | Different Spec | Different Spec |
+| Grand Crusader (Protection)  | Scaled     | Different Spec |                | Different Spec |
+| The Art of War (Retribution) | Scaled     | Different Spec | Different Spec |                |
+

@@ -36,7 +36,7 @@ There is no [conflict](./Conflict) on Top because there is only one spell alert:
 
 ## Cataclysm
 
-The addon partially supports Rogue effects in Cataclysm, as detailed in [#264](../issues/264).
+The addon fully supports Rogue effects in Cataclysm, as detailed in [#264](../issues/264).
 
 ### Spell Alerts
 
@@ -44,14 +44,30 @@ _None_
 
 ### Glowing Buttons
 
-| Ability  | Triggered by                                                  |
-|:-------- |:------------------------------------------------------------- |
-| Backstab | [counter](./Counter), with Murderous Intent\* (Assassination) |
-
-\* unsupported yet
+| Ability  | Triggered by                                                |
+|:-------- |:----------------------------------------------------------- |
+| Backstab | [counter](./Counter), with Murderous Intent (Assassination) |
 
 ### Conflict matrix
 
 The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
 There is no conflict because the Rogue does not have any spell alert.
+
+## Mists of Pandaria
+
+The addon fully supports Rogue effects in Mists of Pandaria.
+
+### Spell Alerts
+
+- Blindside, displayed Left/Right
+
+### Glowing Buttons
+
+There are no glowing buttons, because the game client already glows buttons natively in Mists of Pandaria.
+
+### Conflict matrix
+
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+
+There is no [conflict](./Conflict) on Top because there is only one spell alert: Blindside.
