@@ -8,15 +8,16 @@ For more information about spell alerts, please visit [overlay](./Overlay).
 
 The table below lists advancement about official support for each class. More information about differences between game versions in the [flavor](./Flavor) article.
 
-| Class                          | Era | SoD | Wrath | Cata |
-|:------------------------------ |:--- |:--- |:----- |:---- |
-| [Death Knight](./Death-Knight) | N/A | N/A | OK    | Advanced support [(list)](../issues/232) |
-| [Druid](./Druid)               | OK  | OK  | OK    | OK [(list)](../issues/246) |
-| [Hunter](./Hunter)             | OK  | OK  | OK    | Partial support [(list)](../issues/256) |
-| [Mage](./Mage)                 | OK  | OK  | OK    | OK [(list)](../issues/216) |
-| [Paladin](./Paladin)           | OK  | OK  | OK    | Partial support [(list)](../issues/242) |
-| [Priest](./Priest)             | OK  | OK  | OK    | Partial support [(list)](../issues/261) |
-| [Rogue](./Rogue)               | OK  | OK  | OK    | Partial support [(list)](../issues/264) |
-| [Shaman](./Shaman)             | OK  | OK  | OK    | OK [(list)](../issues/267) |
-| [Warlock](./Warlock)           | OK  | OK  | OK    | OK [(list)](../issues/269) |
-| [Warrior](./Warrior)           | OK  | OK  | OK    | Partial support [(list)](../issues/272) |
+| Class                          | Era | SoD | Wrath | Cata                | MoP                          |
+|:------------------------------ |:--- |:--- |:----- |:------------------- |:---------------------------- |
+| [Death Knight](./Death-Knight) | N/A | N/A | OK    | [OK](../issues/232) | [OK](../releases/tag/v2.4.1) |
+| [Druid](./Druid)               | OK  | OK  | OK    | [OK](../issues/246) | [OK](../releases/tag/v2.5.2) |
+| [Hunter](./Hunter)             | OK  | OK  | OK    | [OK](../issues/256) | [OK](../releases/tag/v2.5.2) |
+| [Mage](./Mage)                 | OK  | OK  | OK    | [OK](../issues/216) | [OK](../releases/tag/v2.5.1) |
+| [Monk](./Monk)                 | N/A | N/A | N/A   | N/A                 | [OK](../releases/tag/v2.5.3) |
+| [Paladin](./Paladin)           | OK  | OK  | OK    | [OK](../issues/242) | [OK](../releases/tag/v2.5.0) |
+| [Priest](./Priest)             | OK  | OK  | OK    | [OK](../issues/261) | [OK](../releases/tag/v2.5.0) |
+| [Rogue](./Rogue)               | OK  | OK  | OK    | [OK](../issues/264) | [OK](../releases/tag/v2.5.3) |
+| [Shaman](./Shaman)             | OK  | OK  | OK    | [OK](../issues/267) | [OK](../releases/tag/v2.4.2) |
+| [Warlock](./Warlock)           | OK  | OK  | OK    | [OK](../issues/269) | [OK](../releases/tag/v2.5.4) |
+| [Warrior](./Warrior)           | OK  | OK  | OK    | [OK](../issues/272) | [OK](../releases/tag/v2.5.4) |
