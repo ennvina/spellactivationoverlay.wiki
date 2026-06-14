@@ -169,33 +169,38 @@ The addon fully supports Druid effects for Mists of Pandaria.
 - Tooth and Claw (Guardian), displayed Top
 - Dream of Cenarius (Guardian), displayed Left/Right
 - Dream of Cenarius (Feral), displayed Left/Right
+- Mangle! (Guardian), displayed Top
 
 ### Glowing Buttons
 
-| Ability          | Triggered by              |
-|:---------------- |:------------------------- |
-| Healing Touch    | Predatory Strikes (Feral) |
-| Rebirth          | Predatory Strikes (Feral) |
-| Entangling Roots | Predatory Strikes (Feral) |
-| Hibernate        | Predatory Strikes (Feral) |
+| Ability            | Triggered by              |
+|:------------------ |:------------------------- |
+| Healing Touch      | Predatory Strikes (Feral) |
+| Rebirth            | Predatory Strikes (Feral) |
+| Entangling Roots   | Predatory Strikes (Feral) |
+| Hibernate          | Predatory Strikes (Feral) |
+| Mangle (Bear form) | Mangle! (Guardian)        |
 
 ### Conflict matrix
 
 The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
-| Top                       | Shooting Stars | Predatory Strikes | Tooth and Claw |
-| ------------------------- |:--------------:|:-----------------:|:--------------:|
-| Shooting Stars (Balance)  |                | Different Spec    | Different Spec |
-| Predatory Strikes (Feral) | Different Spec |                   | Different Spec |
-| Tooth and Claw (Guardian) | Different Spec | Different Spec    |                |
+| Top                       | Shooting Stars | Predatory Strikes | Tooth and Claw | Mangle!        |
+| ------------------------- |:--------------:|:-----------------:|:--------------:|:--------------:|
+| Shooting Stars (Balance)  |                | Different Spec    | Different Spec | Different Spec |
+| Predatory Strikes (Feral) | Different Spec |                   | Different Spec | Different Spec |
+| Tooth and Claw (Guardian) | Different Spec | Different Spec    |                | Scaled\*       |
+| Mangle! (Guardian)        | Different Spec | Different Spec    | Scaled\*       |                |
 
-| Left/Right                    | Omen (Feral)   | Omen (Resto)   | Lunar          | Solar          | Cenarius (Guardian) | Cenarius (Feral) | 
+\* Tooth and Claw and Mangle! have different scale factors but they still slightly overlap with each other. Using scale factors to make them not overlap at all would have resulted in weird visuals. Mangle! visuals have been setup to be always displayed on top of Tooth and Claw visuals, which works well due to how their respective visuals are designed.
+
+| Left/Right                    | Omen (Feral)   | Omen (Resto)   | Lunar          | Solar          | Cenarius (Guardian) | Cenarius (Feral) |
 | ----------------------------- |:--------------:|:--------------:|:--------------:|:--------------:|:-------------------:|:----------------:|
-| Omen of Clarity (Feral)       |                | Different Spec | Different Spec | Different Spec | Different Spec      | Scaled\*         |
+| Omen of Clarity (Feral)       |                | Different Spec | Different Spec | Different Spec | Different Spec      | Scaled\*\*       |
 | Omen of Clarity (Restoration) | Different Spec |                | Different Spec | Different Spec | Different Spec      | Different Spec   |
 | Lunar Eclipse (rune)          | Different Spec | Different Spec |                | Exclusive      | Different Spec      | Different Spec   |
 | Solar Eclipse (rune)          | Different Spec | Different Spec | Exclusive      |                | Different Spec      | Different Spec   |
 | Dream of Cenarius (Guardian)  | Different Spec | Different Spec | Different Spec | Different Spec |                     | Different Spec   |
-| Dream of Cenarius (Feral)     | Scaled\*       | Different Spec | Different Spec | Different Spec | Different Spec      |                  |
+| Dream of Cenarius (Feral)     | Scaled\*\*     | Different Spec | Different Spec | Different Spec | Different Spec      |                  |
 
-\* Omen of Clarity (Feral) and Dream of Cenarius (Feral) have different scale factors but they still slightly overlap with each other. Using scale factors to make them not overlap at all would have resulted in weird visuals. The Omen of Clarity visuals has been setup to be always displayed on top of Dream of Cenarius visuals, which works well due to how their respective visuals are designed.
+\*\* Similar to Tooth and Claw vs. Mangle!, Omen of Clarity (Feral) and Dream of Cenarius (Feral) have different scale factors but they still slightly overlap with each other. Omen of Clarity visuals are always displayed on top of Dream of Cenarius.
