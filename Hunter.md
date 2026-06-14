@@ -31,6 +31,28 @@ There is no conflict on Top because there is only one spell alert: Lock and Load
 | Flanking Strike (rune)       |                 | Scaled        |
 | Cobra Strikes (rune)         | Scaled          |               |
 
+## The Burning Crusade
+
+The addon fully supports Hunter effects for The Burning Crusade.
+
+### Spell Alerts
+
+- Kill Command, displayed Left/Right
+
+### Glowing Buttons
+
+| Ability                  | Triggered by         |
+|:------------------------ |:-------------------- |
+| Mongoose Bite            | [counter](./Counter) |
+| Counterattack (Survival) | counter              |
+| Kill Command             | counter              |
+
+### Conflict matrix
+
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+
+There is no conflict on Left/Right because there is only one spell alert: Kill Command.
+
 ## Wrath of the Lich King
 
 The addon fully supports Hunter effects for Wrath of the Lich King.
