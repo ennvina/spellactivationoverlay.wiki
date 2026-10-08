@@ -2,6 +2,25 @@ The [**Druid**](https://warcraft.wiki.gg/wiki/Druid) class exists since the very
 
 For more information about issues and pull requests related to Druids, please visit https://github.com/ennvina/spellactivationoverlay/issues?q=label%3Adruid
 
+## Forever
+
+### Spell Alerts
+
+- Omen of Clarity (Balance), displayed Left/Right
+- Nature's Grace (Balance), displayed Top
+
+### Glowing Buttons
+
+_None_
+
+### Conflict matrix
+
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+
+There is no conflict on Top because there is only one spell alert: Nature's Grace.
+
+There is no conflict on Left/Right because there is only one spell alert: Omen of Clarity.
+
 ## Classic Era
 
 The addon fully supports Druid effects for Classic Era. Runes are only available on Season of Discovery.

@@ -2,6 +2,25 @@ The [**Hunter**](https://warcraft.wiki.gg/wiki/Hunter) class exists since the ve
 
 For more information about issues and pull requests related to Hunters, please visit https://github.com/ennvina/spellactivationoverlay/issues?q=label%3Ahunter
 
+## Forever
+
+### Spell Alerts
+
+- Mongoose Bite (counter), displayed Top
+
+### Glowing Buttons
+
+| Ability                  | Triggered by         |
+|:------------------------ |:-------------------- |
+| Counterattack            | [counter](./Counter) |
+| Mongoose Bite            | counter              |
+
+### Conflict matrix
+
+The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+
+There is no conflict on Top because there is only one spell alert: Mongoose Bite.
+
 ## Classic Era
 
 The addon fully supports Hunter effects for Classic Era. Runes are only available on Season of Discovery.
@@ -11,6 +30,7 @@ The addon fully supports Hunter effects for Classic Era. Runes are only availabl
 - Lock and Load (rune), displayed Top
 - Flanking Strike (rune), displayed Left/Right
 - Cobra Strikes (rune), displayed Left/Right
+- Mongoose Bite (counter), displayed Top
 
 ### Glowing Buttons
 
@@ -24,7 +44,10 @@ The addon fully supports Hunter effects for Classic Era. Runes are only availabl
 
 The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
-There is no conflict on Top because there is only one spell alert: Lock and Load.
+| Top                     | Lock and Load | Mongoose Bite |
+| ----------------------- |:-------------:|:-------------:|
+| Lock and Load (rune)    |               | Scaled        |
+| Mongoose Bite (counter) | Scaled        |               |
 
 | Left/Right                   | Flanking Strike | Cobra Strikes |
 | ---------------------------- |:---------------:|:-------------:|
@@ -38,6 +61,7 @@ The addon fully supports Hunter effects for The Burning Crusade.
 ### Spell Alerts
 
 - Kill Command, displayed Left/Right
+- Mongoose Bite (counter), displayed Top
 
 ### Glowing Buttons
 
@@ -50,6 +74,8 @@ The addon fully supports Hunter effects for The Burning Crusade.
 ### Conflict matrix
 
 The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+
+There is no conflict on Top because there is only one spell alert: Mongoose Bite.
 
 There is no conflict on Left/Right because there is only one spell alert: Kill Command.
 

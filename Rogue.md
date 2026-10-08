@@ -2,6 +2,22 @@ The [**Rogue**](https://warcraft.wiki.gg/wiki/Rogue) class exists since the very
 
 For more information about issues and pull requests related to Rogues, please visit https://github.com/ennvina/spellactivationoverlay/issues?q=label%3Arogue
 
+## Forever
+
+### Spell Alerts
+
+- Riposte (Combat), displayed Top
+
+### Glowing Buttons
+
+| Ability          | Triggered by         |
+|:---------------- |:-------------------- |
+| Riposte (Combat) | [counter](./Counter) |
+
+### Conflict matrix
+
+There is no [conflict](./Conflict) on Top because there is only one spell alert: Riposte.
+
 ## Classic Era
 
 The addon fully supports Rogue effects for Classic Era. Runes are only available on Season of Discovery.
@@ -12,7 +28,27 @@ The addon fully supports Rogue effects for Classic Era. Runes are only available
 
 ### Glowing Buttons
 
-_None_
+| Ability          | Triggered by         |
+|:---------------- |:-------------------- |
+| Riposte (Combat) | [counter](./Counter) |
+
+### Conflict matrix
+
+There is no [conflict](./Conflict) on Top because there is only one spell alert: Riposte.
+
+## The Burning Crusade
+
+The addon fully supports Rogue effects for Classic Era. Runes are only available on Season of Discovery.
+
+### Spell Alerts
+
+- Riposte (Combat), displayed Top
+
+### Glowing Buttons
+
+| Ability          | Triggered by         |
+|:---------------- |:-------------------- |
+| Riposte (Combat) | [counter](./Counter) |
 
 ### Conflict matrix
 
@@ -28,7 +64,9 @@ The addon fully supports Rogue effects for Wrath of the Lich King.
 
 ### Glowing Buttons
 
-_None_
+| Ability          | Triggered by         |
+|:---------------- |:-------------------- |
+| Riposte (Combat) | [counter](./Counter) |
 
 ### Conflict matrix
 

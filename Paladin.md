@@ -2,6 +2,24 @@ The [**Paladin**](https://warcraft.wiki.gg/wiki/Paladin) class exists since the 
 
 For more information about issues and pull requests related to Paladins, please visit https://github.com/ennvina/spellactivationoverlay/issues?q=label%3Apaladin
 
+## Forever
+
+### Spell Alerts
+
+- _none_
+
+### Glowing Buttons
+
+| Ability             | Triggered by         |
+|:------------------- |:-------------------- |
+| Hammer of Wrath     | [counter](./Counter) |
+| Exorcism            | counter              |
+| Holy Shock (Holy)   | counter              |
+
+### Conflict matrix
+
+There is no [conflict](./Conflict) in because there are no spell alerts.
+
 ## Classic Era
 
 The addon fully supports Paladin effects for Classic Era. Runes are only available on Season of Discovery.
@@ -22,6 +40,10 @@ The addon fully supports Paladin effects for Classic Era. Runes are only availab
 ### Conflict matrix
 
 There is no [conflict](./Conflict) in Classic Era because there are no spell alerts.
+
+## The Burning Crusade
+
+_TBD_
 
 ## Wrath of the Lich King
 
