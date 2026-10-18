@@ -7,6 +7,7 @@ For more information about issues and pull requests related to Rogues, please vi
 ### Spell Alerts
 
 - Riposte (Combat), displayed Top
+- Cutthroat (Subtlety), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -17,6 +18,8 @@ For more information about issues and pull requests related to Rogues, please vi
 ### Conflict matrix
 
 There is no [conflict](./Conflict) on Top because there is only one spell alert: Riposte.
+
+There is no conflict on Left/Right because there is only one spell alert: Cutthroat.
 
 ## Classic Era
 

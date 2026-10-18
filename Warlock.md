@@ -9,6 +9,7 @@ For more information about issues and pull requests related to Warlocks, please 
 ### Spell Alerts
 
 - Nightfall (Affliction), displayed Left/Right
+- Decimation (Demonology), displayed Top
 - Eye of Kilrogg, displayed Top
 
 ### Glowing Buttons
@@ -19,9 +20,12 @@ _None_
 
 The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
-There is no conflict on Top because there is only one spell alert: Eye of Kilrogg.
-
 There is no conflict on Left/Right because there is only one spell alert: Nightfall.
+
+| Top                      | Decimation | Eye of Kilrogg |
+| ------------------------ |:----------:|:--------------:|
+| Decimation (Demonology)  |            | Scaled         |
+| Eye of Kilrogg           | Scaled     |                |
 
 ## Other flavors
 

@@ -12,11 +12,12 @@ For more information about issues and pull requests related to Warriors, please 
 
 ### Glowing Buttons
 
-| Ability   | Triggered by         |
-|:----------|:-------------------- |
-| Overpower | [counter](./Counter) |
-| Execute   | counter              |
-| Revenge   | counter              |
+| Ability      | Triggered by         |
+|:-------------|:-------------------- |
+| Overpower    | [counter](./Counter) |
+| Execute      | counter              |
+| Revenge      | counter              |
+| Victory Rush | counter              |
 
 ### Conflict matrix
 

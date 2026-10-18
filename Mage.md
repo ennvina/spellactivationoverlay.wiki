@@ -7,6 +7,7 @@ For more information about issues and pull requests related to Mages, please vis
 ### Spell Alerts
 
 - Clearcasting (Arcane), displayed Left/Right
+- Fingers of Frost (Frost), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -16,7 +17,10 @@ _None_
 
 The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
-There is no conflict on Left/Right because there is only one spell alert: Clearcasting.
+| Left/Right               | Clearcasting | Fingers of Frost |
+| -------------------------|:------------:|:----------------:|
+| Clearcasting (Arcane)    |              | Scaled           |
+| Fingers of Frost (Frost) | Scaled       |                  |
 
 ## Other flavors
 
