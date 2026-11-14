@@ -9,6 +9,8 @@ For more information about issues and pull requests related to Shamans, please v
 ### Spell Alerts
 
 - Elemental Focus (Elemental), displayed Left/Right
+- Maelstrom Weapon (Enhancement), displayed Top
+- Stormstrike debuff (Enhancement), displayed Top
 
 ### Glowing Buttons
 
@@ -19,6 +21,11 @@ _None_
 The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
 There is no conflict on Left/Right because there is only one spell alert: Elemental Focus.
+
+| Top                              | MSW          | Stormstrike   |
+| ---------------------------------|:------------:|:-------------:|
+| Maelstrom Weapon (Enhancement)   |              | Scaled        |
+| Stormstrike debuff (Enhancement) | Scaled       |               |
 
 ## Other flavors
 

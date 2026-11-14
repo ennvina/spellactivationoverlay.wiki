@@ -7,6 +7,7 @@ For more information about issues and pull requests related to Hunters, please v
 ### Spell Alerts
 
 - Mongoose Bite (counter), displayed Top
+- Rapid Killing (Marksmanship), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -20,6 +21,8 @@ For more information about issues and pull requests related to Hunters, please v
 The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
 There is no conflict on Top because there is only one spell alert: Mongoose Bite.
+
+There is no conflict on Left/Right because there is only one spell alert: Rapid Killing.
 
 ## Classic Era
 

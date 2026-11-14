@@ -6,6 +6,7 @@ For more information about issues and pull requests related to Rogues, please vi
 
 ### Spell Alerts
 
+- Remorseless Attacks (Assassination), displayed Left/Right
 - Riposte (Combat), displayed Top
 - Cutthroat (Subtlety), displayed Left/Right
 
@@ -19,7 +20,10 @@ For more information about issues and pull requests related to Rogues, please vi
 
 There is no [conflict](./Conflict) on Top because there is only one spell alert: Riposte.
 
-There is no conflict on Left/Right because there is only one spell alert: Cutthroat.
+| Left/Right                          | Remorseless     | Cutthroat |
+| ----------------------------------- |:---------------:|:---------:|
+| Remorseless Attacks (Assassination) |                 | Scaled    |
+| Cutthroat (Subtlety)                | Scaled          |           |
 
 ## Classic Era
 

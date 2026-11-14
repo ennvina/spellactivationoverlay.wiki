@@ -6,7 +6,7 @@ For more information about issues and pull requests related to Paladins, please 
 
 ### Spell Alerts
 
-- _none_
+- Infusion of Light (Holy), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -18,7 +18,7 @@ For more information about issues and pull requests related to Paladins, please 
 
 ### Conflict matrix
 
-There is no [conflict](./Conflict) in because there are no spell alerts.
+There is no [conflict](./Conflict) on Left/Right because there is only one spell alert: Infusion of Light.
 
 ## Classic Era
 
@@ -67,6 +67,7 @@ The addon fully supports Paladin effects for Wrath of the Lich King.
 | Holy Light                 | Infusion of Light (Holy)     |
 | Exorcism                   | The Art of War (Retribution) |
 | Flash of Light             | The Art of War (Retribution) |
+| Pray for Light             | Righteousness                |
 
 ### Conflict matrix
 

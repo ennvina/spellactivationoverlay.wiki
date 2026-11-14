@@ -9,6 +9,7 @@ For more information about issues and pull requests related to Priests, please v
 ### Spell Alerts
 
 - Focused Casting (Discipline), displayed Left/Right
+- Searing Light (Holy), displayed Top
 
 ### Glowing Buttons
 
@@ -17,6 +18,8 @@ _None_
 ### Conflict matrix
 
 The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
+
+There is no conflict on Top because there is only one spell alert: Searing Light.
 
 There is no conflict on Left/Right because there is only one spell alert: Focused Casting.
 

@@ -6,7 +6,8 @@ For more information about issues and pull requests related to Druids, please vi
 
 ### Spell Alerts
 
-- Omen of Clarity (Balance), displayed Left/Right
+- Omen of Clarity, displayed Left/Right
+- Eclipse (Balance), displayed Left/Right
 - Nature's Grace (Balance), displayed Top
 
 ### Glowing Buttons
@@ -19,7 +20,10 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 
 There is no conflict on Top because there is only one spell alert: Nature's Grace.
 
-There is no conflict on Left/Right because there is only one spell alert: Omen of Clarity.
+| Left/Right        | Omen     | Eclipse     |
+| ------------------|:--------:|:-----------:|
+| Omen of Clarity   |          | Priority    |
+| Eclipse (Balance) | Priority |             |
 
 ## Classic Era
 

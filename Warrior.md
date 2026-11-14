@@ -8,7 +8,9 @@ For more information about issues and pull requests related to Warriors, please 
 
 ### Spell Alerts
 
-- _none_
+- Overpower (counter), displayed Top
+- Revenge (counter), displayed Left/Right
+- Victory Rush (counter), displayed Top
 
 ### Glowing Buttons
 
@@ -21,7 +23,12 @@ For more information about issues and pull requests related to Warriors, please 
 
 ### Conflict matrix
 
-There is no [conflict](./Conflict) in because there are no spell alerts.
+There is no [conflict](./Conflict) on Left/Right because there is only one spell alert: Revenge.
+
+| Top                    | Overpower | Victory Rush |
+| -----------------------|:---------:|:------------:|
+| Overpower (counter)    |           | Scaled       |
+| Victory Rush (counter) | Scaled    |              |
 
 ## Other flavors
 
