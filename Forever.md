@@ -18,9 +18,10 @@ Glowing Buttons are not supported for auras e.g, Shadow Bolt for Nightfall
 - It is unsure whether Glowing Buttons can become a reality with auras
 - Non-auras Glowing Buttons, such as Warrior's Execute, do work
 
-Most Spell Alerts do not support Progressive Timer
-- Some progressive timer alternatives are being evaluated
-- Support will definitely come someday, but will be different than Classic
+Aura-based Spell Alerts support countdown text through the Spell Alert Text Countdown option
+- The text size is adjustable; setting it to zero hides the countdown
+- The Spell Alert Visual Countdown option makes Left, Right, and Top overlays shrink toward the center as time runs out
+- Other positions and alert types may not support the shrinking effect
 
 Most Spell Alerts cannot have different visuals based on number of stacks
 - Because of that, some effects have been postponed
