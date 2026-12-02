@@ -14,7 +14,8 @@ Each table cell may be one of the following texts:
 - **Different Spec** when effects are triggered by different specializations
 - **Exclusive** when effects cannot happen at the same time due to game mechanics, for example in Wrath of the Lich King, a Balance Druid can either have a Solar Eclipse or Lunar Eclipse, but never both at the same time
 - **Uncommon** when effects should not happen simultaneously in standard builds, but players experimenting uncommon combinations may end up having a conflict
-- **Scaled** when one effect was scaled up or down to let effects coexist in the same location, while still be able to see them both
+- **Scaled** when at least one effect was scaled up or down to let effects coexist at the same location (Top/Left/Right), while still be able to see them both
+- **Shifted** when at least one effect was shifted inwards or outwards to let effects coexist at the same location (Top/Left/Right), while still be able to see them both
 - **Priority** when an order of importance has been set and only the highest priority is displayed when both effects happen at the same time
 - **TODO** when nothing has been done yet, and a solution should be implemented whenever possible, especially if the conflict happens frequently
 

@@ -10,6 +10,8 @@ For more information about issues and pull requests related to Priests, please v
 
 - Focused Casting (Discipline), displayed Left/Right
 - Searing Light (Holy), displayed Top
+- Revelation (enchantment), displayed Left/Right
+- Insight (enchantment), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -21,7 +23,12 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 
 There is no conflict on Top because there is only one spell alert: Searing Light.
 
-There is no conflict on Left/Right because there is only one spell alert: Focused Casting.
+| Left/Right                   | Focused Casting | Revelation | Insight   |
+| -----------------------------|:---------------:|:----------:|:---------:|
+| Focused Casting (Discipline) |                 | Shifted    | Shifted   |
+| Revelation (enchantment)     | Shifted         |            | Exclusive |
+| Insight (enchantment)        | Shifted         | Exclusive  |           |
+
 
 ## Other flavors
 

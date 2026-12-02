@@ -8,6 +8,8 @@ For more information about issues and pull requests related to Paladins, please 
 
 - Infusion of Light (Holy), displayed Left/Right
 - Sealed Wrath, displayed Top
+- Revelation (enchantment), displayed Left/Right
+- Insight (enchantment), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -19,8 +21,13 @@ For more information about issues and pull requests related to Paladins, please 
 
 ### Conflict matrix
 
-There is no [conflict](./Conflict) on Left/Right because there is only one spell alert: Infusion of Light.
 There is no [conflict](./Conflict) on Top because there is only one spell alert: Sealed Wrath.
+
+| Left/Right               | Infusion | Revelation | Insight   |
+| -------------------------|:--------:|:----------:|:---------:|
+| Infusion of Light (Holy) |          | Shifted    | Shifted   |
+| Revelation (enchantment) | Shifted  |            | Exclusive |
+| Insight (enchantment)    | Shifted  | Exclusive  |           |
 
 ## Classic Era
 

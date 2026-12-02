@@ -8,6 +8,8 @@ For more information about issues and pull requests related to Hunters, please v
 
 - Mongoose Bite (counter), displayed Top
 - Rapid Killing (Marksmanship), displayed Left/Right
+- Revelation (enchantment), displayed Left/Right
+- Insight (enchantment), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -22,7 +24,13 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 
 There is no conflict on Top because there is only one spell alert: Mongoose Bite.
 
-There is no conflict on Left/Right because there is only one spell alert: Rapid Killing.
+| Left/Right                   | Rapid Killing | Revelation | Insight    |
+| -----------------------------|:-------------:|:----------:|:----------:|
+| Rapid Killing (Marksmanship) |               | Shifted    | Shifted    |
+| Revelation (enchantment)     | Shifted       |            | Exclusive\*|
+| Insight (enchantment)        | Shifted       | Exclusive\*|            |
+
+\* It is possible that a Hunter equips two weapons and puts Revelation on one weapon and Insight on the other. Although that is unlikely, if that happens then a Priority system will take over to make sure that both spell alerts are visible simultaneously at the same place at the same time.
 
 ## Classic Era
 

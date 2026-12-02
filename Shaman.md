@@ -11,6 +11,8 @@ For more information about issues and pull requests related to Shamans, please v
 - Elemental Focus (Elemental), displayed Left/Right
 - Maelstrom Weapon (Enhancement), displayed Top
 - Stormstrike debuff (Enhancement), displayed Top
+- Revelation (enchantment), displayed Left/Right
+- Insight (enchantment), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -20,12 +22,18 @@ _None_
 
 The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
-There is no conflict on Left/Right because there is only one spell alert: Elemental Focus.
-
 | Top                              | MSW          | Stormstrike   |
 | ---------------------------------|:------------:|:-------------:|
 | Maelstrom Weapon (Enhancement)   |              | Scaled        |
 | Stormstrike debuff (Enhancement) | Scaled       |               |
+
+| Left/Right                  | Elemental Focus | Revelation | Insight    |
+| ----------------------------|:---------------:|:----------:|:----------:|
+| Elemental Focus (Elemental) |                 | Shifted    | Shifted    |
+| Revelation (enchantment)    | Shifted         |            | Exclusive\*|
+| Insight (enchantment)       | Shifted         | Exclusive\*|            |
+
+\* It is possible that an Enhancement Shaman equips two weapons and puts Revelation on one weapon and Insight on the other. Although that is unlikely, if that happens then a Priority system will take over to make sure that both spell alerts are visible simultaneously at the same place at the same time.
 
 ## Other flavors
 

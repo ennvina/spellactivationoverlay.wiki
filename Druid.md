@@ -9,6 +9,8 @@ For more information about issues and pull requests related to Druids, please vi
 - Omen of Clarity, displayed Left/Right
 - Eclipse (Balance), displayed Left/Right
 - Nature's Grace (Balance), displayed Top
+- Revelation (enchantment), displayed Left/Right
+- Insight (enchantment), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -20,10 +22,12 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 
 There is no conflict on Top because there is only one spell alert: Nature's Grace.
 
-| Left/Right        | Omen     | Eclipse     |
-| ------------------|:--------:|:-----------:|
-| Omen of Clarity   |          | Priority    |
-| Eclipse (Balance) | Priority |             |
+| Left/Right               | Omen    | Eclipse | Revelation | Insight   |
+| -------------------------|:-------:|:-------:|:----------:|:---------:|
+| Omen of Clarity          |         | Shifted | Shifted    | Shifted   |
+| Eclipse (Balance)        | Shifted |         | Shifted    | Shifted   |
+| Revelation (enchantment) | Shifted | Shifted |            | Exclusive |
+| Insight (enchantment)    | Shifted | Shifted | Exclusive  |           |
 
 ## Classic Era
 
