@@ -165,7 +165,7 @@ In practice, the only ones that are used are: `"TOP"`, `"LEFT"` and `"RIGHT"`. `
 
 The `SpellActivationOverlay_ShowOverlay` function is internal and shall not be called directly. The one true function that shall be called to display an overlay is:
 ```lua
-function SpellActivationOverlay_ShowAllOverlays(self, spellID, texturePath, positions, scale, r, g, b, autoPulse, forcePulsePlay, endTime, combatOnly, extra)
+function SpellActivationOverlay_ShowAllOverlays(self, spellID, texturePath, positions, scale, r, g, b, a, autoPulse, forcePulsePlay, endTime, combatOnly, extra)
 ```
 Its parameters are almost identical to `SpellActivationOverlay_ShowOverlay` but positioning, flipping and rotating is defined in a single string. The `positions` string can either use one of the predefined locations (see above list), or one of the predefined complex locations using the `complexLocationTable`.
 - `"RIGHT (FLIPPED)"`
@@ -202,7 +202,7 @@ function SAO.RegisterAura(self, name, stacks, spellID, texture, positions, scale
 - **name** is a human-readable name, usually unique but can be shared
 - **stacks** is the number of stacks to trigger the aura, or 0 to trigger at any stacks
 - **texture** is not quite the same as texture path passed to the `ShowAllOverlays` function
-- **positions**, **scale**, **r**, **g**, **b**, **autoPulse** and **combatOnly** are passed as is to `ShowAllOverlays`
+- **positions**, **scale**, **r**, **g**, **b**, **a**, **autoPulse** and **combatOnly** are passed as is to `ShowAllOverlays`
 - **glowIDs** is the optional list of glowing button IDs for the [glowing button](./Glowing-Button) functionality
 
 The `texture` parameter is either:
@@ -223,6 +223,7 @@ At the highest level, the addon may use an [**effect**](./Effect). Here are the 
         location = "Top",
         scale = 1, -- Default is 1
         color = {255, 255, 255}, -- Default is {255, 255, 255}
+        desaturate = false, -- Default is false
         pulse = true, -- Default is true
     }},
 }
