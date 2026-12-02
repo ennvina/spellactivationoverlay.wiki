@@ -15,6 +15,7 @@ For more information about issues and pull requests related to Rogues, please vi
 | Ability          | Triggered by         |
 |:---------------- |:-------------------- |
 | Riposte (Combat) | [counter](./Counter) |
+| Shank            | counter              |
 
 ### Conflict matrix
 
