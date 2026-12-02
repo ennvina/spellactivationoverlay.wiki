@@ -7,6 +7,7 @@ For more information about issues and pull requests related to Paladins, please 
 ### Spell Alerts
 
 - Infusion of Light (Holy), displayed Left/Right
+- Sealed Wrath, displayed Top
 
 ### Glowing Buttons
 
@@ -19,6 +20,7 @@ For more information about issues and pull requests related to Paladins, please 
 ### Conflict matrix
 
 There is no [conflict](./Conflict) on Left/Right because there is only one spell alert: Infusion of Light.
+There is no [conflict](./Conflict) on Top because there is only one spell alert: Sealed Wrath.
 
 ## Classic Era
 
