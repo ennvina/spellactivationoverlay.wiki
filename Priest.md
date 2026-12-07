@@ -10,18 +10,22 @@ For more information about issues and pull requests related to Priests, please v
 
 - Focused Casting (Discipline), displayed Left/Right
 - Searing Light (Holy), displayed Top
+- Blackout (Shadow), displayed Top
 - Revelation (enchantment), displayed Left/Right
 - Insight (enchantment), displayed Left/Right
 
 ### Glowing Buttons
 
-_None_
+- Shadowform (counter)
 
 ### Conflict matrix
 
 The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts between spell alerts displayed at the same location, and what was done to limit their impact.
 
-There is no conflict on Top because there is only one spell alert: Searing Light.
+| Top                  | Searing Light | Blackout |
+| ---------------------|:-------------:|:--------:|
+| Searing Light (Holy) |               | Shifted  |
+| Blackout (Shadow)    | Shifted       |          |
 
 | Left/Right                   | Focused Casting | Revelation | Insight   |
 | -----------------------------|:---------------:|:----------:|:---------:|
