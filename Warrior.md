@@ -11,6 +11,7 @@ For more information about issues and pull requests related to Warriors, please 
 - Overpower (counter), displayed Top
 - Revenge (counter), displayed Left/Right
 - Victory Rush (counter), displayed Top
+- Holy Strength (enchantment), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -23,12 +24,15 @@ For more information about issues and pull requests related to Warriors, please 
 
 ### Conflict matrix
 
-There is no [conflict](./Conflict) on Left/Right because there is only one spell alert: Revenge.
-
 | Top                    | Overpower | Victory Rush |
 | -----------------------|:---------:|:------------:|
 | Overpower (counter)    |           | Scaled       |
 | Victory Rush (counter) | Scaled    |              |
+
+| Left/Right                  | Revenge | Holy Strength |
+| ----------------------------|:-------:|:-------------:|
+| Revenge (counter)           |         | Shifted       |
+| Holy Strength (enchantment) | Shifted |               |
 
 ## Other flavors
 

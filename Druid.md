@@ -11,6 +11,7 @@ For more information about issues and pull requests related to Druids, please vi
 - Nature's Grace (Balance), displayed Top
 - Revelation (enchantment), displayed Left/Right
 - Insight (enchantment), displayed Left/Right
+- Holy Strength (enchantment), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -22,12 +23,13 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 
 There is no conflict on Top because there is only one spell alert: Nature's Grace.
 
-| Left/Right               | Omen    | Eclipse | Revelation | Insight   |
-| -------------------------|:-------:|:-------:|:----------:|:---------:|
-| Omen of Clarity          |         | Shifted | Shifted    | Shifted   |
-| Eclipse (Balance)        | Shifted |         | Shifted    | Shifted   |
-| Revelation (enchantment) | Shifted | Shifted |            | Exclusive |
-| Insight (enchantment)    | Shifted | Shifted | Exclusive  |           |
+| Left/Right                  | Omen    | Eclipse | Revelation | Insight   | Holy Strength |
+| ----------------------------|:-------:|:-------:|:----------:|:---------:|:-------------:|
+| Omen of Clarity             |         | Shifted | Shifted    | Shifted   | Shifted       |
+| Eclipse (Balance)           | Shifted |         | Shifted    | Shifted   | Shifted       |
+| Revelation (enchantment)    | Shifted | Shifted |            | Exclusive | Exclusive     |
+| Insight (enchantment)       | Shifted | Shifted | Exclusive  |           | Exclusive     |
+| Holy Strength (enchantment) | Shifted | Shifted | Exclusive  | Exclusive |               |
 
 ## Classic Era
 

@@ -10,6 +10,7 @@ For more information about issues and pull requests related to Paladins, please 
 - Sealed Wrath, displayed Top
 - Revelation (enchantment), displayed Left/Right
 - Insight (enchantment), displayed Left/Right
+- Holy Strength (enchantment), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -23,11 +24,12 @@ For more information about issues and pull requests related to Paladins, please 
 
 There is no [conflict](./Conflict) on Top because there is only one spell alert: Sealed Wrath.
 
-| Left/Right               | Infusion | Revelation | Insight   |
-| -------------------------|:--------:|:----------:|:---------:|
-| Infusion of Light (Holy) |          | Shifted    | Shifted   |
-| Revelation (enchantment) | Shifted  |            | Exclusive |
-| Insight (enchantment)    | Shifted  | Exclusive  |           |
+| Left/Right                  | Infusion | Revelation | Insight   | Holy Strength |
+| ----------------------------|:--------:|:----------:|:---------:|:-------------:|
+| Infusion of Light (Holy)    |          | Shifted    | Shifted   | Shifted       |
+| Revelation (enchantment)    | Shifted  |            | Exclusive | Exclusive     |
+| Insight (enchantment)       | Shifted  | Exclusive  |           | Exclusive     |
+| Holy Strength (enchantment) | Shifted  | Exclusive  | Exclusive |               |
 
 ## Classic Era
 

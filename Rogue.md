@@ -9,6 +9,7 @@ For more information about issues and pull requests related to Rogues, please vi
 - Remorseless Attacks (Assassination), displayed Left/Right
 - Riposte (Combat), displayed Top
 - Ghostly Strike (Subtlety), displayed Left/Right
+- Holy Strength (enchantment), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -21,10 +22,11 @@ For more information about issues and pull requests related to Rogues, please vi
 
 There is no [conflict](./Conflict) on Top because there is only one spell alert: Riposte.
 
-| Left/Right                          | Remorseless | Ghostly Strike |
-| ----------------------------------- |:-----------:|:--------------:|
-| Remorseless Attacks (Assassination) |             | Shifted        |
-| Ghostly Strike (Subtlety)           | Shifted     |                |
+| Left/Right                          | Remorseless | Ghostly Strike | Holy Strength |
+| ----------------------------------- |:-----------:|:--------------:|:-------------:|
+| Remorseless Attacks (Assassination) |             | Shifted        | Shifted       |
+| Ghostly Strike (Subtlety)           | Shifted     |                | Shifted       |
+| Holy Strength (enchantment)         | Shifted     | Shifted        |               |
 
 ## Classic Era
 
