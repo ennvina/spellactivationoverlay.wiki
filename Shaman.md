@@ -16,7 +16,7 @@ For more information about issues and pull requests related to Shamans, please v
 
 ### Glowing Buttons
 
-_None_
+- Lightning Bolt, at 5 stacks of Maelstrom Weapon (Enhancement)
 
 ### Conflict matrix
 
