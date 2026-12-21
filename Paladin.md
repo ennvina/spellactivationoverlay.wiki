@@ -11,6 +11,7 @@ For more information about issues and pull requests related to Paladins, please 
 - Revelation (enchantment), displayed Left/Right
 - Insight (enchantment), displayed Left/Right
 - Holy Strength (enchantment), displayed Left/Right
+- Edward the Odd (item), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -24,12 +25,13 @@ For more information about issues and pull requests related to Paladins, please 
 
 There is no [conflict](./Conflict) on Top because there is only one spell alert: Sealed Wrath.
 
-| Left/Right                  | Infusion | Revelation | Insight   | Holy Strength |
-| ----------------------------|:--------:|:----------:|:---------:|:-------------:|
-| Infusion of Light (Holy)    |          | Shifted    | Shifted   | Shifted       |
-| Revelation (enchantment)    | Shifted  |            | Exclusive | Exclusive     |
-| Insight (enchantment)       | Shifted  | Exclusive  |           | Exclusive     |
-| Holy Strength (enchantment) | Shifted  | Exclusive  | Exclusive |               |
+| Left/Right                  | Infusion | Revelation | Insight   | Holy Strength | Edward    |
+| ----------------------------|:--------:|:----------:|:---------:|:-------------:|:---------:|
+| Infusion of Light (Holy)    |          | Shifted    | Shifted   | Shifted       | Shifted   |
+| Revelation (enchantment)    | Shifted  |            | Exclusive | Exclusive     | Exclusive |
+| Insight (enchantment)       | Shifted  | Exclusive  |           | Exclusive     | Exclusive |
+| Holy Strength (enchantment) | Shifted  | Exclusive  | Exclusive |               | Exclusive |
+| Edward the Odd (item)       | Shifted  | Exclusive  | Exclusive | Exclusive     |           |
 
 ## Classic Era
 
