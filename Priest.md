@@ -13,6 +13,7 @@ For more information about issues and pull requests related to Priests, please v
 - Blackout (Shadow), displayed Top
 - Revelation (enchantment), displayed Left/Right
 - Insight (enchantment), displayed Left/Right
+- Darkmoon Card: Blue Dragon (item), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -27,11 +28,12 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 | Searing Light (Holy) |               | Shifted  |
 | Blackout (Shadow)    | Shifted       |          |
 
-| Left/Right                   | Focused Casting | Revelation | Insight   |
-| -----------------------------|:---------------:|:----------:|:---------:|
-| Focused Casting (Discipline) |                 | Shifted    | Shifted   |
-| Revelation (enchantment)     | Shifted         |            | Exclusive |
-| Insight (enchantment)        | Shifted         | Exclusive  |           |
+| Left/Right                   | Focused Casting | Revelation | Insight   | Blue Dragon |
+| -----------------------------|:---------------:|:----------:|:---------:|:-----------:|
+| Focused Casting (Discipline) |                 | Shifted    | Shifted   | Shifted     |
+| Revelation (enchantment)     | Shifted         |            | Exclusive | Shifted     |
+| Insight (enchantment)        | Shifted         | Exclusive  |           | Shifted     |
+| Blue Dragon (item)           | Shifted         | Shifted    | Shifted   |             |
 
 
 ## Other flavors

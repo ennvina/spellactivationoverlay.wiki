@@ -14,6 +14,7 @@ For more information about issues and pull requests related to Mages, please vis
 - Wit's End (item), displayed Left/Right
 - Revelation (enchantment), displayed Left/Right
 - Insight (enchantment), displayed Left/Right
+- Darkmoon Card: Blue Dragon (item), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -25,15 +26,16 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 
 There is no conflict on Top because there is only one spell alert: Frozen debuff.
 
-| Left/Right               | Clearcasting | Missile Barrage | Heating Up     | Fingers of Frost | Wit's End | Revelation | Insight   |
-| -------------------------|:------------:|:---------------:|:--------------:|:----------------:|:---------:|:----------:|:---------:|
-| Clearcasting (Arcane)    |              | Shifted         | Shifted        | Shifted          | Shifted   | Shifted    | Shifted   |
-| Missile Barrage (Arcane) | Shifted      |                 | Scaled         | Scaled           | Shifted   | Shifted    | Shifted   |
-| Heating Up (Fire)        | Shifted      | Scaled          |                | Different Spec   | Shifted   | Shifted    | Shifted   |
-| Fingers of Frost (Frost) | Shifted      | Scaled          | Different Spec |                  | Shifted   | Shifted    | Shifted   |
-| Wit's End (item)         | Shifted      | Shifted         | Shifted        | Shifted          |           | Shifted    | Shifted   |
-| Revelation (enchantment) | Shifted      | Shifted         | Shifted        | Shifted          | Shifted   |            | Exclusive |
-| Insight (enchantment)    | Shifted      | Shifted         | Shifted        | Shifted          | Shifted   | Exclusive  |           |
+| Left/Right               | Clearcasting | Missile Barrage | Heating Up     | Fingers of Frost | Wit's End | Revelation | Insight   | Blue Dragon |
+| -------------------------|:------------:|:---------------:|:--------------:|:----------------:|:---------:|:----------:|:---------:|:-----------:|
+| Clearcasting (Arcane)    |              | Shifted         | Shifted        | Shifted          | Shifted   | Shifted    | Shifted   | Shifted     |
+| Missile Barrage (Arcane) | Shifted      |                 | Scaled         | Scaled           | Shifted   | Shifted    | Shifted   | Shifted     |
+| Heating Up (Fire)        | Shifted      | Scaled          |                | Different Spec   | Shifted   | Shifted    | Shifted   | Shifted     |
+| Fingers of Frost (Frost) | Shifted      | Scaled          | Different Spec |                  | Shifted   | Shifted    | Shifted   | Shifted     |
+| Wit's End (item)         | Shifted      | Shifted         | Shifted        | Shifted          |           | Shifted    | Shifted   | Exclusive   |
+| Revelation (enchantment) | Shifted      | Shifted         | Shifted        | Shifted          | Shifted   |            | Exclusive | Shifted     |
+| Insight (enchantment)    | Shifted      | Shifted         | Shifted        | Shifted          | Shifted   | Exclusive  |           | Shifted     |
+| Blue Dragon (item)       | Shifted      | Shifted         | Shifted        | Shifted          | Exclusive | Shifted    | Shifted   |             |
 
 
 ## Other flavors

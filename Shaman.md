@@ -15,6 +15,7 @@ For more information about issues and pull requests related to Shamans, please v
 - Insight (enchantment), displayed Left/Right
 - Holy Strength (enchantment), displayed Left/Right
 - Edward the Odd (item), displayed Left/Right
+- Darkmoon Card: Blue Dragon (item), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -29,13 +30,14 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 | Maelstrom Weapon (Enhancement)   |              | Scaled        |
 | Stormstrike debuff (Enhancement) | Scaled       |               |
 
-| Left/Right                  | Elemental Focus | Revelation | Insight    | Holy Strength | Edward      |
-| ----------------------------|:---------------:|:----------:|:----------:|:-------------:|:-----------:|
-| Elemental Focus (Elemental) |                 | Shifted    | Shifted    | Shifted       | Shifted     |
-| Revelation (enchantment)    | Shifted         |            | Exclusive\*| Exclusive\*   | Exclusive\* |
-| Insight (enchantment)       | Shifted         | Exclusive\*|            | Exclusive\*   | Exclusive\* |
-| Holy Strength (enchantment) | Shifted         | Exclusive\*| Exclusive\*|               | Exclusive\* |
-| Edward the Odd (item)       | Shifted         | Exclusive\*| Exclusive\*| Exclusive\*   |             |
+| Left/Right                  | Elemental Focus | Revelation | Insight    | Holy Strength | Edward      | Blue Dragon |
+| ----------------------------|:---------------:|:----------:|:----------:|:-------------:|:-----------:|:-----------:|
+| Elemental Focus (Elemental) |                 | Shifted    | Shifted    | Shifted       | Shifted     | Shifted     |
+| Revelation (enchantment)    | Shifted         |            | Exclusive\*| Exclusive\*   | Shifted     | Shifted     |
+| Insight (enchantment)       | Shifted         | Exclusive\*|            | Exclusive\*   | Shifted     | Shifted     |
+| Holy Strength (enchantment) | Shifted         | Exclusive\*| Exclusive\*|               | Shifted     | Shifted     |
+| Edward the Odd (item)       | Shifted         | Shifted    | Shifted    | Shifted       |             | Shifted     |
+| Blue Dragon (item)          | Shifted         | Shifted    | Shifted    | Shifted       | Shifted     |             |
 
 \* It is possible that an Enhancement Shaman equips two weapons and puts e.g. Revelation on one weapon and Insight on the other. Although that is unlikely, if that happens then a Priority system will take over to make sure that both spell alerts are visible simultaneously at the same place at the same time.
 

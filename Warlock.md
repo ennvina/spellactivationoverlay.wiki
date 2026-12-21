@@ -13,6 +13,7 @@ For more information about issues and pull requests related to Warlocks, please 
 - Eye of Kilrogg, displayed Top
 - Revelation (enchantment), displayed Left/Right
 - Insight (enchantment), displayed Left/Right
+- Darkmoon Card: Blue Dragon (item), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -27,11 +28,12 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 | Decimation (Demonology)  |            | Scaled         |
 | Eye of Kilrogg           | Scaled     |                |
 
-| Left/Right               | Nightfall | Revelation | Insight   |
-| -------------------------|:---------:|:----------:|:---------:|
-| Nightfall (Affliction)   |           | Shifted    | Shifted   |
-| Revelation (enchantment) | Shifted   |            | Exclusive |
-| Insight (enchantment)    | Shifted   | Exclusive  |           |
+| Left/Right               | Nightfall | Revelation | Insight   | Blue Dragon |
+| -------------------------|:---------:|:----------:|:---------:|:-----------:|
+| Nightfall (Affliction)   |           | Shifted    | Shifted   | Shifted     |
+| Revelation (enchantment) | Shifted   |            | Exclusive | Shifted     |
+| Insight (enchantment)    | Shifted   | Exclusive  |           | Shifted     |
+| Blue Dragon (item)       | Shifted   | Shifted    | Shifted   |             |
 
 
 ## Other flavors

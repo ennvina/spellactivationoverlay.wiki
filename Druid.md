@@ -13,6 +13,7 @@ For more information about issues and pull requests related to Druids, please vi
 - Insight (enchantment), displayed Left/Right
 - Holy Strength (enchantment), displayed Left/Right
 - Edward the Odd (item), displayed Left/Right
+- Darkmoon Card: Blue Dragon (item), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -24,14 +25,15 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 
 There is no conflict on Top because there is only one spell alert: Nature's Grace.
 
-| Left/Right                  | Omen    | Eclipse | Revelation | Insight   | Holy Strength | Edward    |
-| ----------------------------|:-------:|:-------:|:----------:|:---------:|:-------------:|:---------:|
-| Omen of Clarity             |         | Shifted | Shifted    | Shifted   | Shifted       | Shifted   |
-| Eclipse (Balance)           | Shifted |         | Shifted    | Shifted   | Shifted       | Exclusive |
-| Revelation (enchantment)    | Shifted | Shifted |            | Exclusive | Exclusive     | Exclusive |
-| Insight (enchantment)       | Shifted | Shifted | Exclusive  |           | Exclusive     | Exclusive |
-| Holy Strength (enchantment) | Shifted | Shifted | Exclusive  | Exclusive |               | Exclusive |
-| Edward the Odd (item)       | Shifted | Shifted | Exclusive  | Exclusive | Exclusive     |           |
+| Left/Right                  | Omen    | Eclipse | Revelation | Insight   | Holy Strength | Edward    | Blue Dragon |
+| ----------------------------|:-------:|:-------:|:----------:|:---------:|:-------------:|:---------:|:-----------:|
+| Omen of Clarity             |         | Shifted | Shifted    | Shifted   | Shifted       | Shifted   | Shifted     |
+| Eclipse (Balance)           | Shifted |         | Shifted    | Shifted   | Shifted       | Shifted   | Shifted     |
+| Revelation (enchantment)    | Shifted | Shifted |            | Exclusive | Exclusive     | Shifted   | Shifted     |
+| Insight (enchantment)       | Shifted | Shifted | Exclusive  |           | Exclusive     | Shifted   | Shifted     |
+| Holy Strength (enchantment) | Shifted | Shifted | Exclusive  | Exclusive |               | Shifted   | Shifted     |
+| Edward the Odd (item)       | Shifted | Shifted | Shifted    | Shifted   | Shifted       |           | Shifted     |
+| Blue Dragon (item)          | Shifted | Shifted | Shifted    | Shifted   | Shifted       | Shifted   |             |
 
 ## Classic Era
 

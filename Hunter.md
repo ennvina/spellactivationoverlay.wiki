@@ -10,6 +10,7 @@ For more information about issues and pull requests related to Hunters, please v
 - Rapid Killing (Marksmanship), displayed Left/Right
 - Revelation (enchantment), displayed Left/Right
 - Insight (enchantment), displayed Left/Right
+- Darkmoon Card: Blue Dragon (item), displayed Left/Right
 
 ### Glowing Buttons
 
@@ -24,11 +25,12 @@ The [conflict matrix](./Conflict#conflict-matrix) lists potential conflicts betw
 
 There is no conflict on Top because there is only one spell alert: Mongoose Bite.
 
-| Left/Right                   | Rapid Killing | Revelation | Insight    |
-| -----------------------------|:-------------:|:----------:|:----------:|
-| Rapid Killing (Marksmanship) |               | Shifted    | Shifted    |
-| Revelation (enchantment)     | Shifted       |            | Exclusive\*|
-| Insight (enchantment)        | Shifted       | Exclusive\*|            |
+| Left/Right                   | Rapid Killing | Revelation | Insight    | Blue Dragon |
+| -----------------------------|:-------------:|:----------:|:----------:|:-----------:|
+| Rapid Killing (Marksmanship) |               | Shifted    | Shifted    | Shifted     |
+| Revelation (enchantment)     | Shifted       |            | Exclusive\*| Shifted     |
+| Insight (enchantment)        | Shifted       | Exclusive\*|            | Shifted     |
+| Blue Dragon (item)           | Shifted       | Shifted    | Shifted    |             |
 
 \* It is possible that a Hunter equips two weapons and puts Revelation on one weapon and Insight on the other. Although that is unlikely, if that happens then a Priority system will take over to make sure that both spell alerts are visible simultaneously at the same place at the same time.
 
